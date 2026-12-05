@@ -1,19 +1,10 @@
 {
-  "checkedAt": "2026-12-05T10:58:39.174Z",
+  "checkedAt": "2026-12-05T20:45:42.267Z",
   "sources": [
     {
-      "name": "Event Industry News",
-      "category": "eventtech",
-      "url": "https://www.eventindustrynews.com/feed",
-      "ok": false,
-      "items": 0,
-      "error": "served an HTML page, not a feed",
-      "retained": 37
-    },
-    {
-      "name": "Reddit r/aws",
+      "name": "Reddit r/ExperiencedDevs",
       "category": "community",
-      "url": "https://www.reddit.com/r/aws/.rss",
+      "url": "https://www.reddit.com/r/ExperiencedDevs/.rss",
       "ok": false,
       "items": 0,
       "error": "HTTP 404",
@@ -25,9 +16,9 @@
       "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "ok": true,
       "items": 25,
-      "ms": 209,
+      "ms": 187,
       "newestItem": "2026-12-04T22:55:00.000Z",
-      "retained": 97
+      "retained": 89
     },
     {
       "name": "AWS News Blog",
@@ -35,7 +26,7 @@
       "url": "https://aws.amazon.com/blogs/aws/feed/",
       "ok": true,
       "items": 20,
-      "ms": 161,
+      "ms": 125,
       "newestItem": "2026-12-02T16:31:02.000Z",
       "retained": 4
     },
@@ -45,7 +36,7 @@
       "url": "https://blog.cloudflare.com/rss/",
       "ok": true,
       "items": 20,
-      "ms": 127,
+      "ms": 169,
       "newestItem": "2026-12-03T12:13:29.000Z",
       "retained": 3
     },
@@ -55,7 +46,7 @@
       "url": "https://www.microsoft.com/releasecommunications/api/v2/azure/rss",
       "ok": true,
       "items": 25,
-      "ms": 305,
+      "ms": 330,
       "newestItem": "2026-12-03T19:21:32.000Z",
       "retained": 11
     },
@@ -65,7 +56,7 @@
       "url": "https://azure.microsoft.com/en-us/blog/feed/",
       "ok": true,
       "items": 10,
-      "ms": 138,
+      "ms": 428,
       "newestItem": "2026-12-02T17:00:00.000Z",
       "retained": 1
     },
@@ -75,7 +66,7 @@
       "url": "https://cloudblog.withgoogle.com/rss/",
       "ok": true,
       "items": 20,
-      "ms": 1448,
+      "ms": 1293,
       "newestItem": "2026-12-04T17:00:00.000Z",
       "retained": 27
     },
@@ -85,7 +76,7 @@
       "url": "https://cloudblog.withgoogle.com/products/gcp/rss/",
       "ok": true,
       "items": 20,
-      "ms": 1669,
+      "ms": 1054,
       "newestItem": "2026-12-04T17:00:00.000Z",
       "retained": 1
     },
@@ -95,7 +86,7 @@
       "url": "https://kubernetes.io/feed.xml",
       "ok": true,
       "items": 25,
-      "ms": 404,
+      "ms": 243,
       "newestItem": "2026-12-01T18:00:00.000Z",
       "retained": 1
     },
@@ -105,7 +96,7 @@
       "url": "https://www.cncf.io/feed/",
       "ok": true,
       "items": 10,
-      "ms": 325,
+      "ms": 285,
       "newestItem": "2026-12-04T12:30:00.000Z",
       "retained": 7
     },
@@ -115,7 +106,7 @@
       "url": "https://github.blog/changelog/feed/",
       "ok": true,
       "items": 10,
-      "ms": 415,
+      "ms": 121,
       "newestItem": "2026-12-04T23:13:59.000Z",
       "retained": 25
     },
@@ -125,9 +116,9 @@
       "url": "https://github.blog/feed/",
       "ok": true,
       "items": 10,
-      "ms": 440,
+      "ms": 106,
       "newestItem": "2026-12-02T18:30:34.000Z",
-      "retained": 4
+      "retained": 3
     },
     {
       "name": "GitLab Blog",
@@ -135,7 +126,7 @@
       "url": "https://about.gitlab.com/atom.xml",
       "ok": true,
       "items": 20,
-      "ms": 317,
+      "ms": 98,
       "newestItem": "2026-12-04T00:00:00.000Z",
       "retained": 4
     },
@@ -145,9 +136,9 @@
       "url": "https://www.docker.com/blog/feed/",
       "ok": true,
       "items": 10,
-      "ms": 394,
+      "ms": 298,
       "newestItem": "2026-12-04T18:07:50.000Z",
-      "retained": 3
+      "retained": 2
     },
     {
       "name": "HashiCorp Blog",
@@ -155,7 +146,7 @@
       "url": "https://www.hashicorp.com/blog/feed.xml",
       "ok": true,
       "items": 20,
-      "ms": 137,
+      "ms": 162,
       "newestItem": "2026-11-23T19:00:00.000Z",
       "retained": 0,
       "warning": "published recently but nothing was retained — check parser/dedupe"
@@ -166,7 +157,7 @@
       "url": "https://grafana.com/blog/index.xml",
       "ok": true,
       "items": 10,
-      "ms": 231,
+      "ms": 207,
       "newestItem": "2026-12-03T19:36:44.000Z",
       "retained": 2
     },
@@ -176,7 +167,7 @@
       "url": "https://prometheus.io/blog/feed.xml",
       "ok": true,
       "items": 25,
-      "ms": 335,
+      "ms": 141,
       "newestItem": "2026-11-26T00:00:00.000Z",
       "retained": 1
     },
@@ -186,7 +177,7 @@
       "url": "https://github.com/opentofu/opentofu/releases.atom",
       "ok": true,
       "items": 10,
-      "ms": 407,
+      "ms": 412,
       "newestItem": "2026-11-30T15:11:05.000Z",
       "retained": 2
     },
@@ -196,7 +187,7 @@
       "url": "https://github.com/argoproj/argo-cd/releases.atom",
       "ok": true,
       "items": 10,
-      "ms": 1002,
+      "ms": 822,
       "newestItem": "2026-12-02T02:49:15.000Z",
       "retained": 5
     },
@@ -206,7 +197,7 @@
       "url": "https://github.com/fluxcd/flux2/releases.atom",
       "ok": true,
       "items": 10,
-      "ms": 657,
+      "ms": 746,
       "newestItem": "2026-11-20T13:10:16.000Z",
       "retained": 0,
       "warning": "published recently but nothing was retained — check parser/dedupe"
@@ -217,7 +208,7 @@
       "url": "https://github.com/kubernetes/kubernetes/releases.atom",
       "ok": true,
       "items": 10,
-      "ms": 403,
+      "ms": 374,
       "newestItem": "2026-12-04T16:19:04.000Z",
       "retained": 2
     },
@@ -227,7 +218,7 @@
       "url": "https://aws.amazon.com/blogs/devops/feed/",
       "ok": true,
       "items": 20,
-      "ms": 82,
+      "ms": 69,
       "newestItem": "2026-11-20T00:46:23.000Z",
       "retained": 0,
       "warning": "published recently but nothing was retained — check parser/dedupe"
@@ -238,7 +229,7 @@
       "url": "https://web.dev/static/blog/feed.xml",
       "ok": true,
       "items": 10,
-      "ms": 271,
+      "ms": 218,
       "newestItem": "2026-10-02T07:00:00.000Z",
       "retained": 0,
       "dormant": "no posts in 64d — outside the 45d window"
@@ -249,7 +240,7 @@
       "url": "https://developer.chrome.com/static/blog/feed.xml",
       "ok": true,
       "items": 10,
-      "ms": 209,
+      "ms": 310,
       "newestItem": "2026-10-07T07:00:00.000Z",
       "retained": 0,
       "dormant": "no posts in 59d — outside the 45d window"
@@ -260,7 +251,7 @@
       "url": "https://chromereleases.googleblog.com/atom.xml",
       "ok": true,
       "items": 25,
-      "ms": 515,
+      "ms": 423,
       "newestItem": "2026-12-04T18:13:32.569Z",
       "retained": 15
     },
@@ -270,10 +261,10 @@
       "url": "https://hacks.mozilla.org/feed/",
       "ok": true,
       "items": 20,
-      "ms": 175,
+      "ms": 151,
       "newestItem": "2026-08-24T15:32:15.000Z",
       "retained": 0,
-      "dormant": "no posts in 102d — outside the 45d window"
+      "dormant": "no posts in 103d — outside the 45d window"
     },
     {
       "name": "V8 Dev Blog",
@@ -281,7 +272,7 @@
       "url": "https://v8.dev/blog.atom",
       "ok": true,
       "items": 10,
-      "ms": 145,
+      "ms": 103,
       "newestItem": "2025-08-04T00:00:00.000Z",
       "retained": 0,
       "dormant": "no posts in 488d — outside the 45d window"
@@ -292,7 +283,7 @@
       "url": "https://react.dev/rss.xml",
       "ok": true,
       "items": 24,
-      "ms": 127,
+      "ms": 97,
       "newestItem": "2026-09-09T00:00:00.000Z",
       "retained": 0,
       "dormant": "no posts in 87d — outside the 45d window"
@@ -303,7 +294,7 @@
       "url": "https://nextjs.org/feed.xml",
       "ok": true,
       "items": 25,
-      "ms": 114,
+      "ms": 100,
       "newestItem": "2026-12-02T18:00:01.000Z",
       "retained": 3
     },
@@ -323,7 +314,7 @@
       "url": "https://astro.build/rss.xml",
       "ok": true,
       "items": 25,
-      "ms": 84,
+      "ms": 100,
       "newestItem": "2026-11-30T00:00:00.000Z",
       "retained": 1
     },
@@ -333,7 +324,7 @@
       "url": "https://svelte.dev/blog/rss.xml",
       "ok": true,
       "items": 25,
-      "ms": 292,
+      "ms": 319,
       "newestItem": "2026-12-01T00:00:00.000Z",
       "retained": 1
     },
@@ -343,7 +334,7 @@
       "url": "https://blog.vuejs.org/feed.rss",
       "ok": true,
       "items": 15,
-      "ms": 314,
+      "ms": 126,
       "newestItem": "2024-09-01T00:00:00.000Z",
       "retained": 0,
       "dormant": "no posts in 825d — outside the 45d window"
@@ -354,7 +345,7 @@
       "url": "https://nodejs.org/en/feed/blog.xml",
       "ok": true,
       "items": 25,
-      "ms": 116,
+      "ms": 70,
       "newestItem": "2026-12-02T12:00:00.000Z",
       "retained": 4
     },
@@ -364,7 +355,7 @@
       "url": "https://github.com/nodejs/node/releases.atom",
       "ok": true,
       "items": 10,
-      "ms": 1325,
+      "ms": 1485,
       "newestItem": "2026-11-30T23:07:40.000Z",
       "retained": 3
     },
@@ -374,10 +365,10 @@
       "url": "https://deno.com/feed",
       "ok": true,
       "items": 25,
-      "ms": 192,
+      "ms": 93,
       "newestItem": "2026-10-09T15:00:00.000Z",
       "retained": 0,
-      "dormant": "no posts in 56d — outside the 45d window"
+      "dormant": "no posts in 57d — outside the 45d window"
     },
     {
       "name": "Bun Blog",
@@ -385,7 +376,7 @@
       "url": "https://bun.com/rss.xml",
       "ok": true,
       "items": 25,
-      "ms": 244,
+      "ms": 204,
       "newestItem": "2026-11-19T07:10:25.000Z",
       "retained": 0,
       "warning": "published recently but nothing was retained — check parser/dedupe"
@@ -396,7 +387,7 @@
       "url": "https://devblogs.microsoft.com/typescript/feed/",
       "ok": true,
       "items": 10,
-      "ms": 242,
+      "ms": 216,
       "newestItem": "2026-12-04T18:47:44.000Z",
       "retained": 1
     },
@@ -406,7 +397,7 @@
       "url": "https://blog.rust-lang.org/feed.xml",
       "ok": true,
       "items": 10,
-      "ms": 132,
+      "ms": 194,
       "newestItem": "2026-11-27T00:00:00.000Z",
       "retained": 1
     },
@@ -416,7 +407,7 @@
       "url": "https://www.smashingmagazine.com/feed/",
       "ok": true,
       "items": 25,
-      "ms": 280,
+      "ms": 250,
       "newestItem": "2026-12-01T10:00:00.000Z",
       "retained": 2
     },
@@ -426,9 +417,9 @@
       "url": "https://blog.jetbrains.com/feed/",
       "ok": true,
       "items": 12,
-      "ms": 165,
+      "ms": 154,
       "newestItem": "2026-12-05T08:07:44.000Z",
-      "retained": 29
+      "retained": 27
     },
     {
       "name": "Google Developers Blog",
@@ -436,7 +427,7 @@
       "url": "https://blog.google/technology/developers/rss/",
       "ok": true,
       "items": 20,
-      "ms": 507,
+      "ms": 490,
       "newestItem": "2026-12-03T18:00:00.000Z",
       "retained": 5
     },
@@ -446,10 +437,9 @@
       "url": "https://martinfowler.com/feed.atom",
       "ok": true,
       "items": 25,
-      "ms": 270,
-      "newestItem": "2026-11-20T18:38:00.000Z",
-      "retained": 0,
-      "warning": "published recently but nothing was retained — check parser/dedupe"
+      "ms": 289,
+      "newestItem": "2026-12-05T14:40:00.000Z",
+      "retained": 1
     },
     {
       "name": "Thoughtworks Insights",
@@ -457,7 +447,7 @@
       "url": "https://www.thoughtworks.com/rss/insights.xml",
       "ok": true,
       "items": 25,
-      "ms": 347,
+      "ms": 247,
       "newestItem": "2026-12-04T00:00:00.000Z",
       "retained": 11
     },
@@ -467,8 +457,8 @@
       "url": "https://feed.infoq.com/architecture-design/",
       "ok": true,
       "items": 15,
-      "ms": 570,
-      "newestItem": "2026-12-05T05:42:00.000Z",
+      "ms": 508,
+      "newestItem": "2026-12-05T12:00:00.000Z",
       "retained": 15
     },
     {
@@ -477,9 +467,9 @@
       "url": "https://feed.infoq.com/news/",
       "ok": true,
       "items": 15,
-      "ms": 565,
-      "newestItem": "2026-12-05T05:42:00.000Z",
-      "retained": 30
+      "ms": 484,
+      "newestItem": "2026-12-05T12:00:00.000Z",
+      "retained": 29
     },
     {
       "name": "AWS Architecture Blog",
@@ -487,7 +477,7 @@
       "url": "https://aws.amazon.com/blogs/architecture/feed/",
       "ok": true,
       "items": 20,
-      "ms": 70,
+      "ms": 67,
       "newestItem": "2026-11-20T18:49:05.000Z",
       "retained": 0,
       "warning": "published recently but nothing was retained — check parser/dedupe"
@@ -498,7 +488,7 @@
       "url": "https://netflixtechblog.com/feed",
       "ok": true,
       "items": 10,
-      "ms": 562,
+      "ms": 385,
       "newestItem": "2026-11-30T17:01:05.000Z",
       "retained": 0,
       "warning": "published recently but nothing was retained — check parser/dedupe"
@@ -509,7 +499,7 @@
       "url": "https://engineering.fb.com/feed/",
       "ok": true,
       "items": 9,
-      "ms": 331,
+      "ms": 185,
       "newestItem": "2026-12-04T18:56:54.000Z",
       "retained": 2
     },
@@ -519,10 +509,10 @@
       "url": "https://slack.engineering/feed/",
       "ok": true,
       "items": 8,
-      "ms": 302,
+      "ms": 79,
       "newestItem": "2026-07-14T16:10:08.000Z",
       "retained": 0,
-      "dormant": "no posts in 143d — outside the 45d window"
+      "dormant": "no posts in 144d — outside the 45d window"
     },
     {
       "name": "Dropbox Tech",
@@ -530,7 +520,7 @@
       "url": "https://dropbox.tech/feed",
       "ok": true,
       "items": 10,
-      "ms": 684,
+      "ms": 494,
       "newestItem": "2026-11-05T14:00:00.000Z",
       "retained": 0,
       "warning": "published recently but nothing was retained — check parser/dedupe"
@@ -541,7 +531,7 @@
       "url": "https://stripe.com/blog/feed.rss",
       "ok": true,
       "items": 10,
-      "ms": 177,
+      "ms": 106,
       "newestItem": "2026-12-03T00:00:00.000Z",
       "retained": 2
     },
@@ -551,7 +541,7 @@
       "url": "https://engineering.atspotify.com/feed",
       "ok": true,
       "items": 5,
-      "ms": 305,
+      "ms": 252,
       "newestItem": "2026-11-27T14:00:11.000Z",
       "retained": 1
     },
@@ -561,7 +551,7 @@
       "url": "https://discord.com/blog/rss.xml",
       "ok": true,
       "items": 25,
-      "ms": 144,
+      "ms": 64,
       "newestItem": "2026-11-24T00:00:00.000Z",
       "retained": 0,
       "warning": "published recently but nothing was retained — check parser/dedupe"
@@ -572,9 +562,9 @@
       "url": "https://stackoverflow.blog/engineering/feed/",
       "ok": true,
       "items": 25,
-      "ms": 531,
+      "ms": 480,
       "newestItem": "2026-12-04T08:40:00.000Z",
-      "retained": 7
+      "retained": 6
     },
     {
       "name": "The Pragmatic Engineer",
@@ -582,9 +572,9 @@
       "url": "https://newsletter.pragmaticengineer.com/feed",
       "ok": true,
       "items": 20,
-      "ms": 207,
+      "ms": 146,
       "newestItem": "2026-12-03T17:20:57.000Z",
-      "retained": 4
+      "retained": 3
     },
     {
       "name": "OpenAI Blog",
@@ -592,9 +582,9 @@
       "url": "https://openai.com/news/rss.xml",
       "ok": true,
       "items": 25,
-      "ms": 169,
-      "newestItem": "2026-12-04T16:00:00.000Z",
-      "retained": 16
+      "ms": 191,
+      "newestItem": "2026-12-05T09:00:00.000Z",
+      "retained": 17
     },
     {
       "name": "Hugging Face Blog",
@@ -602,9 +592,9 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "ok": true,
       "items": 25,
-      "ms": 130,
+      "ms": 139,
       "newestItem": "2026-12-04T15:30:06.000Z",
-      "retained": 20
+      "retained": 19
     },
     {
       "name": "Simon Willison",
@@ -612,8 +602,8 @@
       "url": "https://simonwillison.net/atom/everything/",
       "ok": true,
       "items": 25,
-      "ms": 135,
-      "newestItem": "2026-12-05T06:14:18.000Z",
+      "ms": 168,
+      "newestItem": "2026-12-05T18:13:53.000Z",
       "retained": 28
     },
     {
@@ -622,9 +612,19 @@
       "url": "https://meetings.skift.com/feed/",
       "ok": true,
       "items": 10,
-      "ms": 172,
+      "ms": 201,
       "newestItem": "2026-11-30T23:39:23.000Z",
       "retained": 2
+    },
+    {
+      "name": "Event Industry News",
+      "category": "eventtech",
+      "url": "https://www.eventindustrynews.com/feed",
+      "ok": true,
+      "items": 10,
+      "ms": 921,
+      "newestItem": "2026-12-04T10:13:36.000Z",
+      "retained": 37
     },
     {
       "name": "PCMA",
@@ -632,7 +632,7 @@
       "url": "https://www.pcma.org/feed/",
       "ok": true,
       "items": 10,
-      "ms": 298,
+      "ms": 154,
       "newestItem": "2026-12-04T07:20:05.000Z",
       "retained": 5
     },
@@ -642,7 +642,7 @@
       "url": "https://www.bizbash.com/rss.xml",
       "ok": true,
       "items": 25,
-      "ms": 593,
+      "ms": 547,
       "newestItem": "2026-12-04T19:14:08.000Z",
       "retained": 13
     },
@@ -652,7 +652,7 @@
       "url": "https://www.tsnn.com/rss.xml",
       "ok": true,
       "items": 25,
-      "ms": 750,
+      "ms": 1228,
       "newestItem": "2026-12-04T20:09:40.000Z",
       "retained": 13
     },
@@ -662,9 +662,9 @@
       "url": "https://www.eventmarketer.com/feed/",
       "ok": true,
       "items": 5,
-      "ms": 224,
+      "ms": 131,
       "newestItem": "2026-12-03T19:01:33.000Z",
-      "retained": 8
+      "retained": 7
     },
     {
       "name": "Krebs on Security",
@@ -672,7 +672,7 @@
       "url": "https://krebsonsecurity.com/feed/",
       "ok": true,
       "items": 10,
-      "ms": 254,
+      "ms": 239,
       "newestItem": "2026-12-02T15:17:48.000Z",
       "retained": 1
     },
@@ -682,9 +682,9 @@
       "url": "https://www.bleepingcomputer.com/feed/",
       "ok": true,
       "items": 15,
-      "ms": 150,
-      "newestItem": "2026-12-04T21:56:42.000Z",
-      "retained": 80
+      "ms": 105,
+      "newestItem": "2026-12-05T20:33:30.000Z",
+      "retained": 81
     },
     {
       "name": "The Hacker News",
@@ -692,9 +692,9 @@
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "ok": true,
       "items": 25,
-      "ms": 229,
-      "newestItem": "2026-12-05T05:55:22.000Z",
-      "retained": 65
+      "ms": 256,
+      "newestItem": "2026-12-05T18:12:30.000Z",
+      "retained": 69
     },
     {
       "name": "Google Project Zero",
@@ -702,7 +702,7 @@
       "url": "https://googleprojectzero.blogspot.com/feeds/posts/default",
       "ok": true,
       "items": 10,
-      "ms": 483,
+      "ms": 411,
       "newestItem": "2026-11-23T08:00:00.000Z",
       "retained": 0,
       "warning": "published recently but nothing was retained — check parser/dedupe"
@@ -713,7 +713,7 @@
       "url": "https://portswigger.net/research/rss",
       "ok": true,
       "items": 25,
-      "ms": 427,
+      "ms": 390,
       "newestItem": "2026-12-02T14:30:00.000Z",
       "retained": 2
     },
@@ -723,7 +723,7 @@
       "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "ok": true,
       "items": 25,
-      "ms": 197,
+      "ms": 63,
       "newestItem": "2026-12-04T12:00:00.000Z",
       "retained": 9
     },
@@ -733,7 +733,7 @@
       "url": "https://www.kali.org/rss.xml",
       "ok": true,
       "items": 10,
-      "ms": 391,
+      "ms": 508,
       "newestItem": "2026-11-04T00:00:00.000Z",
       "retained": 0,
       "warning": "published recently but nothing was retained — check parser/dedupe"
@@ -744,7 +744,7 @@
       "url": "https://isc.sans.edu/rssfeed.xml",
       "ok": true,
       "items": 10,
-      "ms": 178,
+      "ms": 203,
       "newestItem": "2026-12-04T17:26:31.000Z",
       "retained": 15
     },
@@ -754,7 +754,7 @@
       "url": "https://www.schneier.com/feed/atom/",
       "ok": true,
       "items": 10,
-      "ms": 128,
+      "ms": 53,
       "newestItem": "2026-12-04T22:03:12.000Z",
       "retained": 9
     },
@@ -764,7 +764,7 @@
       "url": "https://www.darkreading.com/rss.xml",
       "ok": true,
       "items": 25,
-      "ms": 991,
+      "ms": 671,
       "newestItem": "2026-12-04T20:39:25.000Z",
       "retained": 27
     },
@@ -774,9 +774,9 @@
       "url": "https://therecord.media/feed",
       "ok": true,
       "items": 5,
-      "ms": 228,
+      "ms": 468,
       "newestItem": "2026-12-04T21:00:00.000Z",
-      "retained": 38
+      "retained": 35
     },
     {
       "name": "LWN.net",
@@ -784,9 +784,9 @@
       "url": "https://lwn.net/headlines/rss",
       "ok": true,
       "items": 15,
-      "ms": 235,
+      "ms": 121,
       "newestItem": "2026-12-04T14:51:46.000Z",
-      "retained": 22
+      "retained": 21
     },
     {
       "name": "Phoronix",
@@ -794,9 +794,9 @@
       "url": "https://www.phoronix.com/rss.php",
       "ok": true,
       "items": 25,
-      "ms": 233,
-      "newestItem": "2026-12-05T01:38:50.000Z",
-      "retained": 100
+      "ms": 110,
+      "newestItem": "2026-12-05T20:36:28.000Z",
+      "retained": 107
     },
     {
       "name": "Red Hat Blog",
@@ -804,7 +804,7 @@
       "url": "https://www.redhat.com/en/rss/blog",
       "ok": true,
       "items": 10,
-      "ms": 246,
+      "ms": 109,
       "newestItem": "2026-12-04T00:00:00.000Z",
       "retained": 24
     },
@@ -814,7 +814,7 @@
       "url": "https://ubuntu.com/blog/feed",
       "ok": true,
       "items": 12,
-      "ms": 770,
+      "ms": 530,
       "newestItem": "2026-12-03T08:00:00.000Z",
       "retained": 3
     },
@@ -824,7 +824,7 @@
       "url": "https://github.com/moby/moby/releases.atom",
       "ok": true,
       "items": 10,
-      "ms": 758,
+      "ms": 513,
       "newestItem": "2026-11-24T21:49:50.000Z",
       "retained": 0,
       "warning": "published recently but nothing was retained — check parser/dedupe"
@@ -835,7 +835,7 @@
       "url": "https://github.com/containers/podman/releases.atom",
       "ok": true,
       "items": 10,
-      "ms": 476,
+      "ms": 489,
       "newestItem": "2026-11-24T17:00:07.000Z",
       "retained": 0,
       "warning": "published recently but nothing was retained — check parser/dedupe"
@@ -846,7 +846,7 @@
       "url": "https://github.com/ansible/ansible/releases.atom",
       "ok": true,
       "items": 10,
-      "ms": 334,
+      "ms": 318,
       "newestItem": "2026-11-30T18:59:45.000Z",
       "retained": 3
     },
@@ -856,9 +856,9 @@
       "url": "https://inside.java/feed.xml",
       "ok": true,
       "items": 10,
-      "ms": 344,
-      "newestItem": "2026-12-04T00:00:00.000Z",
-      "retained": 6
+      "ms": 355,
+      "newestItem": "2026-12-05T00:00:00.000Z",
+      "retained": 7
     },
     {
       "name": "InfoQ Java",
@@ -866,7 +866,7 @@
       "url": "https://feed.infoq.com/java/",
       "ok": true,
       "items": 2,
-      "ms": 59,
+      "ms": 71,
       "newestItem": "2026-12-02T16:00:00.000Z",
       "retained": 2
     },
@@ -876,7 +876,7 @@
       "url": "https://spring.io/blog.atom",
       "ok": true,
       "items": 4,
-      "ms": 100,
+      "ms": 49,
       "newestItem": "2026-12-04T00:00:00.000Z",
       "retained": 9
     },
@@ -886,7 +886,7 @@
       "url": "https://quarkus.io/feed.xml",
       "ok": true,
       "items": 25,
-      "ms": 706,
+      "ms": 675,
       "newestItem": "2026-12-03T00:00:00.000Z",
       "retained": 6
     },
@@ -896,7 +896,7 @@
       "url": "https://brooker.co.za/blog/rss.xml",
       "ok": true,
       "items": 25,
-      "ms": 1066,
+      "ms": 838,
       "newestItem": "2026-11-30T00:00:00.000Z",
       "retained": 1
     },
@@ -906,7 +906,7 @@
       "url": "https://danluu.com/atom.xml",
       "ok": true,
       "items": 25,
-      "ms": 367,
+      "ms": 409,
       "newestItem": "2026-11-02T00:00:00.000Z",
       "retained": 0,
       "warning": "published recently but nothing was retained — check parser/dedupe"
@@ -917,7 +917,7 @@
       "url": "https://jvns.ca/atom.xml",
       "ok": true,
       "items": 20,
-      "ms": 543,
+      "ms": 624,
       "newestItem": "2026-09-27T00:00:00.000Z",
       "retained": 0,
       "dormant": "no posts in 69d — outside the 45d window"
@@ -928,9 +928,9 @@
       "url": "https://blog.bytebytego.com/feed",
       "ok": true,
       "items": 20,
-      "ms": 461,
-      "newestItem": "2026-12-04T16:02:11.000Z",
-      "retained": 8
+      "ms": 421,
+      "newestItem": "2026-12-05T16:30:58.000Z",
+      "retained": 9
     },
     {
       "name": "Airbnb Engineering",
@@ -938,7 +938,7 @@
       "url": "https://medium.com/feed/airbnb-engineering",
       "ok": true,
       "items": 10,
-      "ms": 349,
+      "ms": 607,
       "newestItem": "2026-11-17T18:01:03.000Z",
       "retained": 0,
       "warning": "published recently but nothing was retained — check parser/dedupe"
@@ -949,7 +949,7 @@
       "url": "https://engineering.grab.com/feed.xml",
       "ok": true,
       "items": 10,
-      "ms": 262,
+      "ms": 387,
       "newestItem": "2026-12-05T00:00:00.000Z",
       "retained": 1
     },
@@ -959,10 +959,10 @@
       "url": "https://blog.flipkart.tech/feed",
       "ok": true,
       "items": 10,
-      "ms": 372,
+      "ms": 612,
       "newestItem": "2026-08-03T12:26:43.000Z",
       "retained": 0,
-      "dormant": "no posts in 123d — outside the 45d window"
+      "dormant": "no posts in 124d — outside the 45d window"
     },
     {
       "name": "ITNEXT",
@@ -970,7 +970,7 @@
       "url": "https://itnext.io/feed",
       "ok": true,
       "items": 10,
-      "ms": 373,
+      "ms": 414,
       "newestItem": "2026-12-04T15:49:59.000Z",
       "retained": 37
     },
@@ -980,7 +980,7 @@
       "url": "https://blog.hotstar.com/feed",
       "ok": true,
       "items": 10,
-      "ms": 248,
+      "ms": 505,
       "newestItem": "2026-11-28T10:43:06.000Z",
       "retained": 1
     },
@@ -990,7 +990,7 @@
       "url": "https://eng.lyft.com/feed",
       "ok": true,
       "items": 10,
-      "ms": 276,
+      "ms": 359,
       "newestItem": "2026-11-17T14:27:11.000Z",
       "retained": 0,
       "warning": "published recently but nothing was retained — check parser/dedupe"
@@ -1001,7 +1001,7 @@
       "url": "https://zerodha.tech/index.xml",
       "ok": true,
       "items": 15,
-      "ms": 125,
+      "ms": 106,
       "newestItem": "2026-11-19T06:30:00.000Z",
       "retained": 2
     },
@@ -1011,7 +1011,7 @@
       "url": "https://medium.com/feed/pinterest-engineering",
       "ok": true,
       "items": 10,
-      "ms": 202,
+      "ms": 223,
       "newestItem": "2026-12-01T20:31:01.000Z",
       "retained": 1
     },
@@ -1021,7 +1021,7 @@
       "url": "https://engineering.zalando.com/atom.xml",
       "ok": true,
       "items": 25,
-      "ms": 287,
+      "ms": 203,
       "newestItem": "2026-12-01T23:00:00.000Z",
       "retained": 2
     },
@@ -1031,7 +1031,7 @@
       "url": "https://medium.com/feed/expedia-group-tech",
       "ok": true,
       "items": 10,
-      "ms": 214,
+      "ms": 253,
       "newestItem": "2026-11-24T12:01:01.000Z",
       "retained": 0,
       "warning": "published recently but nothing was retained — check parser/dedupe"
@@ -1042,7 +1042,7 @@
       "url": "https://medium.com/feed/agoda-engineering",
       "ok": true,
       "items": 10,
-      "ms": 260,
+      "ms": 186,
       "newestItem": "2026-11-26T04:44:24.000Z",
       "retained": 1
     },
@@ -1052,14 +1052,14 @@
       "url": "https://hn.algolia.com/api/v1/search",
       "ok": true,
       "items": 30,
-      "retained": 384
+      "retained": 389
     },
     {
       "name": "DEV / architecture",
       "category": "community",
       "url": "https://dev.to/api/articles?tag=architecture&per_page=15&top=14",
       "ok": true,
-      "items": 9,
+      "items": 8,
       "retained": 29
     },
     {
@@ -1075,7 +1075,7 @@
       "category": "community",
       "url": "https://dev.to/api/articles?tag=devops&per_page=15&top=14",
       "ok": true,
-      "items": 13,
+      "items": 14,
       "retained": 29
     },
     {
