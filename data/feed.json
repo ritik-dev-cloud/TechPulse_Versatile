@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T02:41:04.425Z",
+ "generatedAt": "2026-12-23T11:42:41.199Z",
  "retainDays": 45,
  "categories": [
   {
@@ -50,26 +50,434 @@
  ],
  "stats": {
   "totalItems": 1400,
-  "newThisRun": 34,
-  "last24h": 157,
-  "sourcesOk": 108,
+  "newThisRun": 39,
+  "last24h": 150,
+  "sourcesOk": 118,
   "sourcesTotal": 120,
   "repos": 77,
   "unlicensedRepos": 17,
   "restrictedRepos": 0,
   "byCategory": {
-   "cloud": 153,
+   "cloud": 151,
    "devops": 99,
-   "webdev": 102,
-   "architecture": 89,
-   "ai": 62,
-   "eventtech": 46,
-   "security": 254,
-   "platform": 154,
-   "community": 441
+   "webdev": 100,
+   "architecture": 93,
+   "ai": 63,
+   "eventtech": 47,
+   "security": 238,
+   "platform": 156,
+   "community": 453
   }
  },
  "items": [
+  {
+   "id": "1ujku6w",
+   "title": "Linux Live Update Orchestrator Now Supports Preserving PCI Devices Across Kernel Updates",
+   "url": "https://www.phoronix.com/news/Linux-7.5-LUO",
+   "source": "Phoronix",
+   "category": "platform",
+   "published": "2026-12-23T11:08:38.000Z",
+   "summary": "The Kernel HandOver \"KHO\" and Live Update Orchestrator \"LUO\" improvements have been merged for the Linux 7.5 kernel for that Google-led approach to live kernel updating with Kexec and avoiding the need to reboot the system. New this cycle is the ability to preserve PCI/PCIe devices across kernel updates...",
+   "author": "Michael Larabel",
+   "tags": [],
+   "priority": 2,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
+  },
+  {
+   "id": "17nbw25",
+   "title": "Presentation: From Chaos to Clarity: Modern SBOM Practices That Actually Work",
+   "url": "https://www.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+   "source": "InfoQ Architecture",
+   "category": "architecture",
+   "published": "2026-12-23T11:00:00.000Z",
+   "summary": "Viktor Petersson shares strategies for operationalizing Software Bills of Materials (SBOMs) ahead of EU Cyber Resilience Act deadlines. He covers building high-quality SBOMs in CI pipelines through creation, augmentation, enrichment, and Cosign attestation, avoiding monolithic container pitfalls, managing…",
+   "author": "Viktor Petersson",
+   "tags": [
+    "Continuous Integration",
+    "DevSecOps",
+    "Governance",
+    "Compliance",
+    "Transcripts"
+   ],
+   "priority": 1,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
+  },
+  {
+   "id": "ydu8yr",
+   "title": "Linux 7.5 Introduces RXArray Module As Part Of New Rust Code",
+   "url": "https://www.phoronix.com/news/Linux-7.5-Rust",
+   "source": "Phoronix",
+   "category": "platform",
+   "published": "2026-12-23T10:55:00.000Z",
+   "summary": "The core Rust changes have been merged for the Linux 7.5 kernel that include the introduction of a new \"RXArray\" module...",
+   "author": "Michael Larabel",
+   "tags": [],
+   "priority": 2,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
+  },
+  {
+   "id": "gy5vpa",
+   "title": "Are We Starting to Talk Like Chatbots?",
+   "url": "https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html",
+   "source": "Hacker News",
+   "category": "community",
+   "published": "2026-12-23T10:46:08Z",
+   "summary": "13 points · 5 comments",
+   "author": "@gumby",
+   "tags": [],
+   "score": 13,
+   "discussion": "https://news.ycombinator.com/item?id=51021197",
+   "priority": 1,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
+  },
+  {
+   "id": "fphign",
+   "title": "MSI Mystic Light Driver, Razer Fan Driver & Other New Sensor Support In Linux 7.5",
+   "url": "https://www.phoronix.com/news/Linux-7.5-HWMON",
+   "source": "Phoronix",
+   "category": "platform",
+   "published": "2026-12-23T10:41:42.000Z",
+   "summary": "The hardware monitoring \"HWMON\" subsystem changes were merged this week for the in-development Linux 7.5 kernel. There are new drivers and expanded hardware sensor support coming with this 2027 kernel...",
+   "author": "Michael Larabel",
+   "tags": [],
+   "priority": 2,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
+  },
+  {
+   "id": "1h52nvq",
+   "title": "Financial services giant Voya discloses data breach affecting advisors",
+   "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+   "source": "BleepingComputer",
+   "category": "security",
+   "published": "2026-12-23T10:40:05.000Z",
+   "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+   "author": "Sergiu Gatlan",
+   "tags": [],
+   "priority": 1,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
+  },
+  {
+   "id": "1uzdgod",
+   "title": "Quoting Boris Cherny",
+   "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "published": "2026-12-23T10:29:47.000Z",
+   "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to…",
+   "author": "",
+   "tags": [],
+   "priority": 1,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
+  },
+  {
+   "id": "1r68p3w",
+   "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+   "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+   "source": "The Hacker News",
+   "category": "security",
+   "published": "2026-12-23T10:00:46.000Z",
+   "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted…",
+   "author": "info@thehackernews.com (The Hacker News)",
+   "tags": [],
+   "priority": 1,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
+  },
+  {
+   "id": "1hdcvxd",
+   "title": "The PhD System in Mathematics",
+   "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+   "source": "Hacker News",
+   "category": "community",
+   "published": "2026-12-23T09:36:47Z",
+   "summary": "40 points · 11 comments",
+   "author": "@mathgenius",
+   "tags": [],
+   "score": 40,
+   "discussion": "https://news.ycombinator.com/item?id=51020661",
+   "priority": 1,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
+  },
+  {
+   "id": "1r2l0fi",
+   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "category": "security",
+   "published": "2026-12-23T09:34:17.000Z",
+   "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+   "author": "Sergiu Gatlan",
+   "tags": [],
+   "priority": 1,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
+  },
+  {
+   "id": "1ms5nbl",
+   "title": "HashiCorp Suspends HCP Terraform After CI Credential Theft",
+   "url": "https://www.infoq.com/news/2026/12/hashicorp-ci-credential-theft/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=news",
+   "source": "InfoQ News",
+   "category": "architecture",
+   "published": "2026-12-23T09:00:00.000Z",
+   "summary": "Compromised HashiCorp automation accounts were used to run credential-stealing code, exposing release-signing keys, cloud credentials and other secrets used to build and distribute Terraform, Vault, Packer and Consul. HashiCorp has restricted releases, rotated credentials and, following a separate security incident…",
+   "author": "Matt Saunders",
+   "tags": [
+    "Cloud Security",
+    "Terraform",
+    "Hashicorp",
+    "DevOps",
+    "news"
+   ],
+   "priority": 2,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
+  },
+  {
+   "id": "lf6ley",
+   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+   "url": "https://news.ycombinator.com/item?id=51020354",
+   "source": "Hacker News",
+   "category": "community",
+   "published": "2026-12-23T08:57:45Z",
+   "summary": "114 points · 70 comments",
+   "author": "@fouc",
+   "tags": [],
+   "score": 114,
+   "discussion": "https://news.ycombinator.com/item?id=51020354",
+   "priority": 1,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
+  },
+  {
+   "id": "iuont0",
+   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+   "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+   "source": "BleepingComputer",
+   "category": "security",
+   "published": "2026-12-23T08:30:49.000Z",
+   "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+   "author": "Sergiu Gatlan",
+   "tags": [],
+   "priority": 1,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
+  },
+  {
+   "id": "1a8uxt5",
+   "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
+   "url": "https://isc.sans.edu/diary/rss/33650",
+   "source": "SANS Internet Storm Center",
+   "category": "security",
+   "published": "2026-12-23T08:24:03.000Z",
+   "summary": "Wireshark has a new feature: process metadata capture.",
+   "author": "",
+   "tags": [],
+   "priority": 2,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
+  },
+  {
+   "id": "faa8zd",
+   "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+   "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+   "source": "The Hacker News",
+   "category": "security",
+   "published": "2026-12-23T08:21:46.000Z",
+   "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresses is that chats…",
+   "author": "info@thehackernews.com (The Hacker News)",
+   "tags": [],
+   "priority": 1,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
+  },
+  {
+   "id": "1teiyze",
+   "title": "Tell HN: Claude Is Stopping My Everything",
+   "url": "https://news.ycombinator.com/item?id=51019938",
+   "source": "Hacker News",
+   "category": "community",
+   "published": "2026-12-23T08:07:08Z",
+   "summary": "302 points · 103 comments",
+   "author": "@cik",
+   "tags": [],
+   "score": 302,
+   "discussion": "https://news.ycombinator.com/item?id=51019938",
+   "priority": 1,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
+  },
+  {
+   "id": "tkd681",
+   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+   "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+   "source": "The Hacker News",
+   "category": "security",
+   "published": "2026-12-23T08:06:55.000Z",
+   "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The company…",
+   "author": "info@thehackernews.com (The Hacker News)",
+   "tags": [],
+   "priority": 1,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
+  },
+  {
+   "id": "w7tonk",
+   "title": "Microsoft's 1.4B Buildings",
+   "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+   "source": "Hacker News",
+   "category": "community",
+   "published": "2026-12-23T07:44:01Z",
+   "summary": "76 points · 12 comments",
+   "author": "@marklit",
+   "tags": [],
+   "score": 76,
+   "discussion": "https://news.ycombinator.com/item?id=51019777",
+   "priority": 1,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
+  },
+  {
+   "id": "at6qpt",
+   "title": "Node.js 27 Alpha: First Release Under New Annual Cadence with V8 15.6 and New ECMAScript Features",
+   "url": "https://www.infoq.com/news/2026/12/node-27-alpha/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=news",
+   "source": "InfoQ News",
+   "category": "architecture",
+   "published": "2026-12-23T07:21:00.000Z",
+   "summary": "Node.js 27.0.0-alpha.0.0.0 is the first Alpha under a new annual release cadence. It updates V8 to 15.6, enables new ECMAScript iterator features, upgrades OpenSSL to 4.1.0, and changes serialization formats and memory defaults. Breaking changes may still occur. Alpha builds are not for production; Node.js recommends…",
+   "author": "Daniel Curtis",
+   "tags": [
+    "TypeScript",
+    "JavaScript",
+    "Web Development",
+    "Node.js",
+    "Development"
+   ],
+   "priority": 2,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
+  },
+  {
+   "id": "t1lksc",
+   "title": "Baldur's Gate II",
+   "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+   "source": "Hacker News",
+   "category": "community",
+   "published": "2026-12-23T07:10:24Z",
+   "summary": "112 points · 48 comments",
+   "author": "@doppp",
+   "tags": [],
+   "score": 112,
+   "discussion": "https://news.ycombinator.com/item?id=51019482",
+   "priority": 1,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
+  },
+  {
+   "id": "iue4sd",
+   "title": "Using GitHub from IPv6-only hosts",
+   "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+   "source": "Hacker News",
+   "category": "community",
+   "published": "2026-12-23T07:02:00Z",
+   "summary": "79 points · 34 comments",
+   "author": "@mohaera",
+   "tags": [],
+   "score": 79,
+   "discussion": "https://news.ycombinator.com/item?id=51019417",
+   "priority": 1,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
+  },
+  {
+   "id": "pj7ny6",
+   "title": "M&A: Nineteen Group Scoops Up MAINSTREAM, Its 11th Acquisition in 2026",
+   "url": "https://www.tsnn.com/trade-shows-conferences/m-a-nineteen-group-acquires-mainstream-adding-asset-management-events-in-australia-and-u-k-",
+   "source": "TSNN Trade Show News",
+   "category": "eventtech",
+   "published": "2026-12-23T07:00:00.000Z",
+   "summary": "The acquisition adds asset management events in Australia and U.K. to Nineteen Group's maintenance and reliability lineup.",
+   "author": "TSNN News",
+   "tags": [],
+   "priority": 2,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
+  },
+  {
+   "id": "12k5odp",
+   "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "source": "Hacker News",
+   "category": "community",
+   "published": "2026-12-23T06:40:37Z",
+   "summary": "153 points · 115 comments",
+   "author": "@myhandleisbest",
+   "tags": [],
+   "score": 153,
+   "discussion": "https://news.ycombinator.com/item?id=51019266",
+   "priority": 1,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
+  },
+  {
+   "id": "p99gfq",
+   "title": "Targeted model compression leads to compute multipliers",
+   "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+   "source": "Hacker News",
+   "category": "community",
+   "published": "2026-12-23T06:36:28Z",
+   "summary": "61 points · 11 comments",
+   "author": "@ifiamyourllm",
+   "tags": [],
+   "score": 61,
+   "discussion": "https://news.ycombinator.com/item?id=51019239",
+   "priority": 1,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
+  },
+  {
+   "id": "yb0hla",
+   "title": "Moonshot Kimi 3.2 Flash",
+   "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+   "source": "Hacker News",
+   "category": "community",
+   "published": "2026-12-23T06:27:34Z",
+   "summary": "198 points · 48 comments",
+   "author": "@ma2kx",
+   "tags": [],
+   "score": 198,
+   "discussion": "https://news.ycombinator.com/item?id=51019176",
+   "priority": 1,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
+  },
+  {
+   "id": "1lrdax5",
+   "title": "Happy Birthday, London Underground",
+   "url": "https://plus.maths.org/happy-birthday-london-underground",
+   "source": "Hacker News",
+   "category": "community",
+   "published": "2026-12-23T06:14:19Z",
+   "summary": "55 points · 32 comments",
+   "author": "@vismit2000",
+   "tags": [],
+   "score": 55,
+   "discussion": "https://news.ycombinator.com/item?id=51019090",
+   "priority": 1,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
+  },
+  {
+   "id": "1ywu7pf",
+   "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+   "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+   "source": "Hacker News",
+   "category": "community",
+   "published": "2026-12-23T04:44:21Z",
+   "summary": "216 points · 17 comments",
+   "author": "@BOOSTERHIDROGEN",
+   "tags": [],
+   "score": 216,
+   "discussion": "https://news.ycombinator.com/item?id=51018472",
+   "priority": 1,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
+  },
+  {
+   "id": "1gowiif",
+   "title": "The bitter lesson is still upon us",
+   "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+   "source": "Hacker News",
+   "category": "community",
+   "published": "2026-12-23T02:59:09Z",
+   "summary": "202 points · 106 comments",
+   "author": "@gmays",
+   "tags": [],
+   "score": 202,
+   "discussion": "https://news.ycombinator.com/item?id=51017768",
+   "priority": 1,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
+  },
   {
    "id": "lyk8ur",
    "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
@@ -148,10 +556,10 @@
    "source": "Hacker News",
    "category": "community",
    "published": "2026-12-23T00:28:03Z",
-   "summary": "149 points · 15 comments",
+   "summary": "574 points · 62 comments",
    "author": "@brushfoot",
    "tags": [],
-   "score": 149,
+   "score": 574,
    "discussion": "https://news.ycombinator.com/item?id=51016411",
    "priority": 1,
    "firstSeen": "2026-12-23T02:41:04.425Z"
@@ -178,10 +586,10 @@
    "source": "Hacker News",
    "category": "community",
    "published": "2026-12-23T00:08:06Z",
-   "summary": "55 points · 3 comments",
+   "summary": "136 points · 8 comments",
    "author": "@unpredict",
    "tags": [],
-   "score": 55,
+   "score": 136,
    "discussion": "https://news.ycombinator.com/item?id=51016173",
    "priority": 1,
    "firstSeen": "2026-12-23T02:41:04.425Z"
@@ -200,6 +608,19 @@
    "discussion": "https://news.ycombinator.com/item?id=51016158",
    "priority": 1,
    "firstSeen": "2026-12-23T02:41:04.425Z"
+  },
+  {
+   "id": "1b78kmg",
+   "title": "Everyone has AI. Nobody can price it",
+   "url": "https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/everyone-has-ai-nobody-can-price-it",
+   "source": "Thoughtworks Insights",
+   "category": "architecture",
+   "published": "2026-12-23T00:00:00.000Z",
+   "summary": "Everyone has AI. Nobody can price it",
+   "author": "Nikunj Gupta",
+   "tags": [],
+   "priority": 2,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
   },
   {
    "id": "imujhq",
@@ -374,10 +795,10 @@
    "source": "Hacker News",
    "category": "community",
    "published": "2026-12-22T22:02:33Z",
-   "summary": "163 points · 41 comments",
+   "summary": "346 points · 95 comments",
    "author": "@perks_12",
    "tags": [],
-   "score": 163,
+   "score": 346,
    "discussion": "https://news.ycombinator.com/item?id=51014479",
    "priority": 1,
    "firstSeen": "2026-12-23T02:41:04.425Z"
@@ -646,10 +1067,10 @@
    "source": "Hacker News",
    "category": "community",
    "published": "2026-12-22T19:47:35Z",
-   "summary": "262 points · 108 comments",
+   "summary": "434 points · 216 comments",
    "author": "@xnx",
    "tags": [],
-   "score": 262,
+   "score": 434,
    "discussion": "https://news.ycombinator.com/item?id=51012173",
    "priority": 1,
    "firstSeen": "2026-12-22T21:37:00.845Z"
@@ -661,10 +1082,10 @@
    "source": "Hacker News",
    "category": "community",
    "published": "2026-12-22T19:46:26Z",
-   "summary": "1077 points · 585 comments",
+   "summary": "1541 points · 806 comments",
    "author": "@iamronaldo",
    "tags": [],
-   "score": 1077,
+   "score": 1541,
    "discussion": "https://news.ycombinator.com/item?id=51012156",
    "priority": 1,
    "firstSeen": "2026-12-22T21:37:00.845Z"
@@ -1149,10 +1570,10 @@
    "source": "Hacker News",
    "category": "community",
    "published": "2026-12-22T16:16:01Z",
-   "summary": "516 points · 59 comments",
+   "summary": "888 points · 102 comments",
    "author": "@surprisetalk",
    "tags": [],
-   "score": 516,
+   "score": 888,
    "discussion": "https://news.ycombinator.com/item?id=51008888",
    "priority": 1,
    "firstSeen": "2026-12-22T21:37:00.845Z"
@@ -1190,10 +1611,10 @@
    "source": "Hacker News",
    "category": "community",
    "published": "2026-12-22T15:58:09Z",
-   "summary": "1318 points · 263 comments",
+   "summary": "1512 points · 311 comments",
    "author": "@notfried",
    "tags": [],
-   "score": 1318,
+   "score": 1512,
    "discussion": "https://news.ycombinator.com/item?id=51008586",
    "priority": 1,
    "firstSeen": "2026-12-22T21:37:00.845Z"
@@ -1210,6 +1631,21 @@
    "tags": [],
    "priority": 2,
    "firstSeen": "2026-12-22T16:00:21.418Z"
+  },
+  {
+   "id": "rq2hcp",
+   "title": "Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth",
+   "url": "https://random.earth/",
+   "source": "Hacker News",
+   "category": "community",
+   "published": "2026-12-22T15:53:07Z",
+   "summary": "33 points · 7 comments",
+   "author": "@kirchhoff",
+   "tags": [],
+   "score": 33,
+   "discussion": "https://news.ycombinator.com/item?id=51008513",
+   "priority": 1,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
   },
   {
    "id": "fa359k",
@@ -1290,10 +1726,10 @@
    "source": "Hacker News",
    "category": "community",
    "published": "2026-12-22T15:24:53Z",
-   "summary": "233 points · 372 comments",
+   "summary": "417 points · 582 comments",
    "author": "@Insanity",
    "tags": [],
-   "score": 233,
+   "score": 417,
    "discussion": "https://news.ycombinator.com/item?id=51008021",
    "priority": 1,
    "firstSeen": "2026-12-22T21:37:00.845Z"
@@ -1370,7 +1806,7 @@
    "source": "The Hacker News",
    "category": "security",
    "published": "2026-12-22T14:53:38.000Z",
-   "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a…",
+   "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to…",
    "author": "info@thehackernews.com (The Hacker News)",
    "tags": [],
    "priority": 1,
@@ -1506,6 +1942,26 @@
    "discussion": "https://news.ycombinator.com/item?id=51006898",
    "priority": 1,
    "firstSeen": "2026-12-22T16:00:21.418Z"
+  },
+  {
+   "id": "urta9y",
+   "title": "Revisiting MicroPython: Building a Journal Worth Trusting",
+   "url": "https://dev.to/kenwalger/revisiting-micropython-building-a-journal-worth-trusting-4kae",
+   "source": "DEV Community",
+   "category": "architecture",
+   "published": "2026-12-22T14:07:00Z",
+   "summary": "Exploring engineering trade-offs, binary record formats, defensive persistence, and experimental...",
+   "author": "Ken W Alger",
+   "tags": [
+    "micropython",
+    "python",
+    "iot",
+    "architecture"
+   ],
+   "score": 11,
+   "devtoSurface": "tag:architecture",
+   "priority": 3,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
   },
   {
    "id": "5g1wxw",
@@ -1729,6 +2185,19 @@
    "firstSeen": "2026-12-22T16:00:21.418Z"
   },
   {
+   "id": "89x2b8",
+   "title": "Vercel Sandbox deletion now waits for shutdown",
+   "url": "https://vercel.com/changelog/vercel-sandbox-deletion-now-waits-for-shutdown",
+   "source": "Vercel Blog",
+   "category": "webdev",
+   "published": "2026-12-22T11:51:00.000Z",
+   "summary": "Vercel Sandbox now waits for the current session to stop and release its attached resources, so you can remount a Vercel Drive as soon as the delete request succeeds. Previously, the delete request could return while the session was still shutting down. Trying to mount the same drive on a new sandbox during that time…",
+   "author": "Luke Phillips-Sheard",
+   "tags": [],
+   "priority": 2,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
+  },
+  {
    "id": "7auqyk",
    "title": "A Language Model Built by Hand",
    "url": "https://www.vals.ai/research/hand-built-language-model",
@@ -1840,10 +2309,25 @@
     "devops",
     "opensource"
    ],
-   "score": 11,
+   "score": 13,
    "devtoSurface": "tag:devops",
    "priority": 3,
    "firstSeen": "2026-12-22T21:37:00.845Z"
+  },
+  {
+   "id": "asb3by",
+   "title": "WebAssembly components define a canonical ABI for cross-language values",
+   "url": "https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md",
+   "source": "Hacker News",
+   "category": "community",
+   "published": "2026-12-22T10:58:09Z",
+   "summary": "47 points · 8 comments",
+   "author": "@vexel2951",
+   "tags": [],
+   "score": 47,
+   "discussion": "https://news.ycombinator.com/item?id=51004801",
+   "priority": 1,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
   },
   {
    "id": "1gzg30h",
@@ -2652,6 +3136,21 @@
    "firstSeen": "2026-12-22T06:53:53.288Z"
   },
   {
+   "id": "1m2doow",
+   "title": "Curling Particles – Procedural GPU Patterns",
+   "url": "https://catlikecoding.com/godot/procedural-gpu-patterns/12-curling-particles/",
+   "source": "Hacker News",
+   "category": "community",
+   "published": "2026-12-21T23:23:01Z",
+   "summary": "12 points · 0 comments",
+   "author": "@ibobev",
+   "tags": [],
+   "score": 12,
+   "discussion": "https://news.ycombinator.com/item?id=50999095",
+   "priority": 1,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
+  },
+  {
    "id": "1i9ptoi",
    "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
    "url": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
@@ -2730,6 +3229,21 @@
    "tags": [],
    "priority": 1,
    "firstSeen": "2026-12-21T23:10:12.443Z"
+  },
+  {
+   "id": "1ug8bz5",
+   "title": "AWS Network Security Manager is now available in AWS GovCloud (US) Regions",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-security-mgr-govcloud",
+   "source": "AWS What's New",
+   "category": "cloud",
+   "published": "2026-12-21T23:00:00.000Z",
+   "summary": "Today, AWS announces the general availability of AWS Network Security Manager in AWS GovCloud (US). Network Security Manager features always-on security deployment automation that applies AWS WAF, and AWS Shield security protection to Internet facing assets like AWS Application Load Balancer. This automated approach…",
+   "author": "aws@amazon.com",
+   "tags": [
+    "marketing:marchitecture/security-identit…"
+   ],
+   "priority": 1,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
   },
   {
    "id": "2g1kl",
@@ -2850,10 +3364,10 @@
    "source": "Hacker News",
    "category": "community",
    "published": "2026-12-21T22:11:36Z",
-   "summary": "310 points · 84 comments",
+   "summary": "466 points · 116 comments",
    "author": "@hn_acker",
    "tags": [],
-   "score": 310,
+   "score": 466,
    "discussion": "https://news.ycombinator.com/item?id=50998293",
    "priority": 1,
    "firstSeen": "2026-12-22T21:37:00.845Z"
@@ -4221,6 +4735,21 @@
    "firstSeen": "2026-12-21T15:55:16.529Z"
   },
   {
+   "id": "2jrnrk",
+   "title": "Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)",
+   "url": "https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/",
+   "source": "Hacker News",
+   "category": "community",
+   "published": "2026-12-21T13:45:26Z",
+   "summary": "12 points · 1 comments",
+   "author": "@crispweed",
+   "tags": [],
+   "score": 12,
+   "discussion": "https://news.ycombinator.com/item?id=50990518",
+   "priority": 1,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
+  },
+  {
    "id": "d445q7",
    "title": "Linux 7.5 Introducing The Ability To Create + Open Directory In One Go",
    "url": "https://www.phoronix.com/news/Linux-7.5-Create-Open-Directory",
@@ -4859,6 +5388,26 @@
    "firstSeen": "2026-12-21T15:55:16.529Z"
   },
   {
+   "id": "504npc",
+   "title": "Reading Compose logs: one timeline, one color per service",
+   "url": "https://dev.to/startupcafe/reading-compose-logs-one-timeline-one-color-per-service-23mc",
+   "source": "DEV Community",
+   "category": "devops",
+   "published": "2026-12-21T07:09:21Z",
+   "summary": "You start a Compose project with six services. Something is wrong: a request fails, a worker...",
+   "author": "Manly Beach Labs",
+   "tags": [
+    "docker",
+    "kubernetes",
+    "containers",
+    "devops"
+   ],
+   "score": 28,
+   "devtoSurface": "tag:kubernetes",
+   "priority": 3,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
+  },
+  {
    "id": "1a54r7t",
    "title": "BotID checks now include reason categories",
    "url": "https://vercel.com/changelog/botid-checks-now-include-reason-categories",
@@ -4978,6 +5527,21 @@
    "discussion": "https://news.ycombinator.com/item?id=50984921",
    "priority": 1,
    "firstSeen": "2026-12-21T05:59:31.890Z"
+  },
+  {
+   "id": "djmikr",
+   "title": "We're probably looking at the end of running “stable versions”",
+   "url": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore",
+   "source": "Hacker News",
+   "category": "community",
+   "published": "2026-12-21T03:05:02Z",
+   "summary": "95 points · 62 comments",
+   "author": "@todsacerdoti",
+   "tags": [],
+   "score": 95,
+   "discussion": "https://news.ycombinator.com/item?id=50984879",
+   "priority": 1,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
   },
   {
    "id": "cr7zzw",
@@ -6925,6 +7489,19 @@
    "firstSeen": "2026-12-21T15:55:16.529Z"
   },
   {
+   "id": "53eq4n",
+   "title": "Event Check-In in Under 10 Seconds: eShow’s RFID & Analytics",
+   "url": "https://www.tsnn.com/event-tech/event-check-in-in-under-10-seconds-eshow-s-rfid-analytics",
+   "source": "TSNN Trade Show News",
+   "category": "eventtech",
+   "published": "2026-12-19T07:00:00.000Z",
+   "summary": "eShow EVP John Dandeneau joins TSNN’s Danica Tormohlen to explain how registration, RFID and NFC technology can turn attendee activity into insights organizers can act on.",
+   "author": "TSNN News",
+   "tags": [],
+   "priority": 2,
+   "firstSeen": "2026-12-23T11:42:41.199Z"
+  },
+  {
    "id": "1buzg62",
    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
    "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
@@ -8359,8 +8936,8 @@
   {
    "id": "kjhfdl",
    "title": "QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production",
-   "url": "https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=news",
-   "source": "InfoQ News",
+   "url": "https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+   "source": "InfoQ Architecture",
    "category": "architecture",
    "published": "2026-12-18T16:18:00.000Z",
    "summary": "At QCon AI New York 2026, Nancy Wang, who leads Cyber Products at OpenAI, opened the conference arguing that authorization, not authentication, is the hard problem for agents in production. The keynote covered task-scoped grants that narrow as they are delegated, revocation that services actually check and verified…",
@@ -8369,10 +8946,10 @@
     "Security",
     "Agents",
     "QCon AI New York 2026",
-    "Architecture & Design",
-    "AI, ML & Data Engineering"
+    "AI, ML & Data Engineering",
+    "Architecture & Design"
    ],
-   "priority": 2,
+   "priority": 1,
    "firstSeen": "2026-12-18T16:24:56.312Z"
   },
   {
@@ -18940,7 +19517,7 @@
     "discuss",
     "softwareengineering"
    ],
-   "score": 37,
+   "score": 38,
    "devtoSurface": "tag:architecture",
    "priority": 3,
    "firstSeen": "2026-12-16T19:02:43.550Z"
@@ -19483,537 +20060,6 @@
    ],
    "priority": 2,
    "firstSeen": "2026-12-16T07:04:35.874Z"
-  },
-  {
-   "id": "1ypdrjr",
-   "title": "From Lean to everyday QA: Formal methods for technical docs",
-   "url": "https://cloud.google.com/blog/topics/developers-practitioners/from-lean-to-everyday-qa-formal-methods-for-technical-docs/",
-   "source": "Google Cloud Blog",
-   "category": "cloud",
-   "published": "2026-12-15T14:00:00.000Z",
-   "summary": "You've probably seen Lean in headlines about AI models solving hard math proofs, or recent research using proof assistants to verify library code. The same family of formal methods also works for everyday quality assurance on documentation. In this post, we show how you can pair a constraint solver with Gemini to…",
-   "author": "Karl Weinmeister",
-   "tags": [
-    "Developers & Practitioners"
-   ],
-   "priority": 2,
-   "firstSeen": "2026-12-16T07:04:35.874Z"
-  },
-  {
-   "id": "4syu78",
-   "title": "Redefining the IDE: Intelligence, Delivered Everywhere",
-   "url": "https://blog.jetbrains.com/blog/2026/12/15/redefining-the-ide-intelligence-delivered-everywhere/",
-   "source": "JetBrains Blog",
-   "category": "webdev",
-   "published": "2026-12-15T13:57:37.000Z",
-   "summary": "Our strategy for the agentic software development lifecycle (SDLC): one code intelligence engine for you and your agents, and the tools to work with both, wherever they run. Developers are spending less and less time in their IDEs. As AI takes on much of what IDEs used to handle on their own, the traditional IDE […]",
-   "author": "Anastasia Kazakova",
-   "tags": [],
-   "priority": 2,
-   "firstSeen": "2026-12-16T07:04:35.874Z"
-  },
-  {
-   "id": "9zr666",
-   "title": "Apple Patches December 2026, (Tue, Dec 15th)",
-   "url": "https://isc.sans.edu/diary/rss/33626",
-   "source": "SANS Internet Storm Center",
-   "category": "security",
-   "published": "2026-12-15T13:33:19.000Z",
-   "summary": "Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited.",
-   "author": "",
-   "tags": [],
-   "priority": 2,
-   "firstSeen": "2026-12-16T07:04:35.874Z"
-  },
-  {
-   "id": "dn9945",
-   "title": "Bots Introduce Themselves in Different Ways. Write Down How",
-   "url": "https://itnext.io/bots-introduce-themselves-in-different-ways-write-down-how-c2e1e4c2a8e2?source=rss----5b301f10ddcd---4",
-   "source": "ITNEXT",
-   "category": "community",
-   "published": "2026-12-15T13:26:58.000Z",
-   "summary": "Bots Introduce Themselves in Different Ways. Write Down How. A practical guide to recording crawlers and AI assistants in your analytics, and why a bot’s label is no basis for security Unless something separates them, a request from a crawler, an uptime check or somebody’s AI assistant is logged in the same tables as…",
-   "author": "omrilotan",
-   "tags": [],
-   "priority": 2,
-   "firstSeen": "2026-12-16T07:04:35.874Z"
-  },
-  {
-   "id": "1bq20b5",
-   "title": "Your AI Agents Believe Every Row. Check These Eight Things in Fabric First",
-   "url": "https://itnext.io/fabric-data-factory-ai-agents-eight-checks-69a866e471f6?source=rss----5b301f10ddcd---4",
-   "source": "ITNEXT",
-   "category": "community",
-   "published": "2026-12-15T13:24:56.000Z",
-   "summary": "Mirrored Snowflake roles, Copy job streams, Spark dataflows, dbt, Copilot repairs, and the Azure Data Factory upgrade Continue reading on ITNEXT »",
-   "author": "Dave R | Microsoft Azure & AI MVP ☁️",
-   "tags": [],
-   "priority": 2,
-   "firstSeen": "2026-12-16T07:04:35.874Z"
-  },
-  {
-   "id": "1h4xv8a",
-   "title": "AI Agents Are Now Your Database’s Heaviest User. Here’s What Has to Change",
-   "url": "https://itnext.io/ai-agents-are-now-your-databases-heaviest-user-here-s-what-has-to-change-ad3fa4a294bd?source=rss----5b301f10ddcd---4",
-   "source": "ITNEXT",
-   "category": "community",
-   "published": "2026-12-15T13:23:32.000Z",
-   "summary": "From Microsoft’s Azure database scenarios: 8.2x faster HA writes, a 36-second query cut to 3.8 on the same Postgres connection, and an… Continue reading on ITNEXT »",
-   "author": "Dave R | Microsoft Azure & AI MVP ☁️",
-   "tags": [],
-   "priority": 2,
-   "firstSeen": "2026-12-16T07:04:35.874Z"
-  },
-  {
-   "id": "1nmacs8",
-   "title": "One PostgreSQL Table. From 100 to 1 Billion Requests per Second.",
-   "url": "https://dev.to/adamthedeveloper/one-postgresql-table-from-100-to-1-billion-requests-per-second-57cl",
-   "source": "DEV Community",
-   "category": "architecture",
-   "published": "2026-12-15T13:17:54Z",
-   "summary": "Hey guys! It's been a while. I'll spare you the life updates and get straight into it. Today, we're...",
-   "author": "Adam - The Developer ✨",
-   "tags": [
-    "postgres",
-    "distributedsystems",
-    "backend",
-    "architecture"
-   ],
-   "score": 30,
-   "devtoSurface": "tag:architecture",
-   "priority": 3,
-   "firstSeen": "2026-12-16T07:04:35.874Z"
-  },
-  {
-   "id": "lhb2a7",
-   "title": "I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.",
-   "url": "https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl",
-   "source": "DEV Community",
-   "category": "cloud",
-   "published": "2026-12-15T13:09:15Z",
-   "summary": "The Well-Architected review skill found one hole in my read-only AI SRE on AWS. I attacked it live, fixed it and measured the result: steered root causes went from 12/40 to 0/40, with no latency cost.",
-   "author": "Sarvar Nadaf",
-   "tags": [
-    "aws",
-    "security",
-    "ai",
-    "devops"
-   ],
-   "score": 101,
-   "devtoSurface": "tag:aws",
-   "priority": 3,
-   "firstSeen": "2026-12-16T07:04:35.874Z"
-  },
-  {
-   "id": "1e9xhut",
-   "title": "Making the web agent-native with WebMCP",
-   "url": "https://vercel.com/blog/making-the-web-agent-native-with-webmcp",
-   "source": "Vercel Blog",
-   "category": "webdev",
-   "published": "2026-12-15T13:00:00.000Z",
-   "summary": "WebMCP is a proposed browser API that lets a web page expose its features as tools that AI agents can call directly. Each tool has a name, a natural-language description, and an optional JSON Schema for its inputs and outputs, so an agent calls search , contact_support , or add_to_cart instead of guessing which button…",
-   "author": "Eric Dodds",
-   "tags": [],
-   "priority": 2,
-   "firstSeen": "2026-12-17T01:29:28.968Z"
-  },
-  {
-   "id": "2tpow0",
-   "title": "How to run governed BigQuery forecasting from Google Antigravity",
-   "url": "https://cloud.google.com/blog/topics/developers-practitioners/how-to-run-governed-bigquery-forecasting-from-google-antigravity/",
-   "source": "Google Cloud Blog",
-   "category": "cloud",
-   "published": "2026-12-15T12:58:00.000Z",
-   "summary": "Forecasting on warehouse data often means switching between your code editor, the BigQuery console, CSV exports, and a custom forecasting script. The shortcut, pasting a sensitive schema into an unmanaged chat, is worse because your data leaves the controls that your organization set up. This post shows how to keep…",
-   "author": "Jeff Nelson",
-   "tags": [
-    "Developers & Practitioners"
-   ],
-   "priority": 2,
-   "firstSeen": "2026-12-16T19:02:43.550Z"
-  },
-  {
-   "id": "1pauctb",
-   "title": "Dream to Reality: Informa's Paid Staff Program Opens Doors for Next-Gen Workforce",
-   "url": "https://www.tsnn.com/people-career-development/dream-to-reality-informa-s-paid-staff-program-opens-doors-for-next-gen-workforce",
-   "source": "TSNN Trade Show News",
-   "category": "eventtech",
-   "published": "2026-12-15T12:51:16.000Z",
-   "summary": "Starting in 2027, disadvantaged students will work as paid staff at 15+ Informa events through an expanded Dream Opportunity partnership.",
-   "author": "Matt Swenson",
-   "tags": [],
-   "priority": 2,
-   "firstSeen": "2026-12-15T12:53:29.287Z"
-  },
-  {
-   "id": "1dh0xmb",
-   "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-   "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-   "source": "The Hacker News",
-   "category": "security",
-   "published": "2026-12-15T12:40:00.000Z",
-   "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someone grant an attacker access to a…",
-   "author": "info@thehackernews.com (The Hacker News)",
-   "tags": [],
-   "priority": 1,
-   "firstSeen": "2026-12-16T07:04:35.874Z"
-  },
-  {
-   "id": "1g22aqn",
-   "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-   "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-   "source": "The Hacker News",
-   "category": "security",
-   "published": "2026-12-15T12:35:00.000Z",
-   "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access…",
-   "author": "info@thehackernews.com (The Hacker News)",
-   "tags": [],
-   "priority": 1,
-   "firstSeen": "2026-12-16T07:04:35.874Z"
-  },
-  {
-   "id": "1ikau48",
-   "title": "The platform must account for what its agents do",
-   "url": "https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/",
-   "source": "CNCF Blog",
-   "category": "devops",
-   "published": "2026-12-15T12:30:00.000Z",
-   "summary": "Implementing the Safe Operating Model with cloud native technologies In our previous article, The boundary problem in agentic AI is a platform problem, we established that bounded autonomy is a property of the platform an agent...",
-   "author": "William Rizzo (Kairos Maintainer | CNCF Ambassador) & Kasper Borg Nissen (CNCF…",
-   "tags": [],
-   "priority": 1,
-   "firstSeen": "2026-12-15T12:53:29.287Z"
-  },
-  {
-   "id": "g7p9ag",
-   "title": "AI Recovers Typing from Audio",
-   "url": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
-   "source": "Schneier on Security",
-   "category": "security",
-   "published": "2026-12-15T12:03:49.000Z",
-   "summary": "Here’s someone who asked GPT Astra 6.3 to recover typing from a video. This isn’t new—we already know this is possible—but now it is easy and available to everyone.",
-   "author": "Bruce Schneier",
-   "tags": [],
-   "priority": 2,
-   "firstSeen": "2026-12-15T12:53:29.287Z"
-  },
-  {
-   "id": "9pzwmo",
-   "title": "The rich world's sexual recession is getting worse",
-   "url": "https://www.economist.com/international/2026/11/25/the-rich-worlds-sexual-recession-is-getting-worse",
-   "source": "Hacker News",
-   "category": "community",
-   "published": "2026-12-15T12:03:46Z",
-   "summary": "37 points · 38 comments",
-   "author": "@geremiiah",
-   "tags": [],
-   "score": 37,
-   "discussion": "https://news.ycombinator.com/item?id=50903761",
-   "priority": 1,
-   "firstSeen": "2026-12-15T12:53:29.287Z"
-  },
-  {
-   "id": "tetiha",
-   "title": "I Love APL and Tacit Programming [video]",
-   "url": "https://www.youtube.com/watch?v=qE5JRyqj7Ck",
-   "source": "Hacker News",
-   "category": "community",
-   "published": "2026-12-15T12:00:26Z",
-   "summary": "39 points · 11 comments",
-   "author": "@surprisetalk",
-   "tags": [],
-   "score": 39,
-   "discussion": "https://news.ycombinator.com/item?id=50903730",
-   "priority": 1,
-   "firstSeen": "2026-12-18T20:44:04.024Z"
-  },
-  {
-   "id": "som5a4",
-   "title": "Siemens Polarion",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
-   "source": "CISA Advisories",
-   "category": "security",
-   "published": "2026-12-15T12:00:00.000Z",
-   "summary": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The following versions of Siemens Polarion…",
-   "author": "CISA",
-   "tags": [],
-   "priority": 1,
-   "firstSeen": "2026-12-16T07:04:35.874Z"
-  },
-  {
-   "id": "shcr1i",
-   "title": "Siemens COMOS",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
-   "source": "CISA Advisories",
-   "category": "security",
-   "published": "2026-12-15T12:00:00.000Z",
-   "summary": "View CSAF Summary COMOS is affected by multiple heap-based buffer overflows in the third-party component PDFium. An attacker could exploit these vulnerabilities to achieve arbitrary code execution by tricking a user into importing or opening a crafted PDF file. Siemens has released a new version for COMOS and…",
-   "author": "CISA",
-   "tags": [],
-   "priority": 1,
-   "firstSeen": "2026-12-16T07:04:35.874Z"
-  },
-  {
-   "id": "1hx6jj1",
-   "title": "Siemens WIBU CodeMeter Runtime",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
-   "source": "CISA Advisories",
-   "category": "security",
-   "published": "2026-12-15T12:00:00.000Z",
-   "summary": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recommends updating to the…",
-   "author": "CISA",
-   "tags": [],
-   "priority": 1,
-   "firstSeen": "2026-12-16T07:04:35.874Z"
-  },
-  {
-   "id": "r11a1n",
-   "title": "Schneider Electric PowerLogic Engineering Suite",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
-   "source": "CISA Advisories",
-   "category": "security",
-   "published": "2026-12-15T12:00:00.000Z",
-   "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, integration, testing…",
-   "author": "CISA",
-   "tags": [],
-   "priority": 1,
-   "firstSeen": "2026-12-16T07:04:35.874Z"
-  },
-  {
-   "id": "1afh6i8",
-   "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
-   "source": "CISA Advisories",
-   "category": "security",
-   "published": "2026-12-15T12:00:00.000Z",
-   "summary": "View CSAF Summary SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432. The vulnerability is a use-after-free in the Linux kernel’s IPv4 TCP connection handling that could allow an unauthenticated remote attacker to cause memory corruption, a denial of service, or potentially execute arbitrary code. Siemens…",
-   "author": "CISA",
-   "tags": [],
-   "priority": 1,
-   "firstSeen": "2026-12-16T07:04:35.874Z"
-  },
-  {
-   "id": "1e945a2",
-   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-   "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-   "source": "CISA Advisories",
-   "category": "security",
-   "published": "2026-12-15T12:00:00.000Z",
-   "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability…",
-   "author": "CISA",
-   "tags": [],
-   "priority": 1,
-   "firstSeen": "2026-12-16T07:04:35.874Z"
-  },
-  {
-   "id": "clsf6p",
-   "title": "Siemens SIMATIC S7 PLCs Web Server",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
-   "source": "CISA Advisories",
-   "category": "security",
-   "published": "2026-12-15T12:00:00.000Z",
-   "summary": "View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could compromise the…",
-   "author": "CISA",
-   "tags": [],
-   "priority": 1,
-   "firstSeen": "2026-12-16T07:04:35.874Z"
-  },
-  {
-   "id": "a4ldrh",
-   "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
-   "source": "CISA Advisories",
-   "category": "security",
-   "published": "2026-12-15T12:00:00.000Z",
-   "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided below may risk unauthenticated remote code execution which…",
-   "author": "CISA",
-   "tags": [],
-   "priority": 1,
-   "firstSeen": "2026-12-16T07:04:35.874Z"
-  },
-  {
-   "id": "17a0938",
-   "title": "Schneider Electric Google Brotli Decoder",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
-   "source": "CISA Advisories",
-   "category": "security",
-   "published": "2026-12-15T12:00:00.000Z",
-   "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and Microsoft .NET, used…",
-   "author": "CISA",
-   "tags": [],
-   "priority": 1,
-   "firstSeen": "2026-12-16T07:04:35.874Z"
-  },
-  {
-   "id": "ik3ths",
-   "title": "Siemens SCALANCE LPE9403 and LPE9423",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
-   "source": "CISA Advisories",
-   "category": "security",
-   "published": "2026-12-15T12:00:00.000Z",
-   "summary": "View CSAF Summary SCALANCE LPE9403 and LPE9423 with Firmware ≤ V5.0 contain memory corruption vulnerabilities. This could allow an unauthenticated attacker with adjacent network access to cause a denial-of-service condition. Siemens recommends mitigations for products where fixes are not or not yet available. The…",
-   "author": "CISA",
-   "tags": [],
-   "priority": 1,
-   "firstSeen": "2026-12-16T07:04:35.874Z"
-  },
-  {
-   "id": "2und3r",
-   "title": "Siemens debsbom",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
-   "source": "CISA Advisories",
-   "category": "security",
-   "published": "2026-12-15T12:00:00.000Z",
-   "summary": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has released a new version…",
-   "author": "CISA",
-   "tags": [],
-   "priority": 1,
-   "firstSeen": "2026-12-16T07:04:35.874Z"
-  },
-  {
-   "id": "vu8j99",
-   "title": "Siemens Tecnomatix Plant Simulation",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
-   "source": "CISA Advisories",
-   "category": "security",
-   "published": "2026-12-15T12:00:00.000Z",
-   "summary": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code execution. Siemens has…",
-   "author": "CISA",
-   "tags": [],
-   "priority": 1,
-   "firstSeen": "2026-12-16T07:04:35.874Z"
-  },
-  {
-   "id": "7k2lcw",
-   "title": "Siemens Building X Access for Android/iOS",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
-   "source": "CISA Advisories",
-   "category": "security",
-   "published": "2026-12-15T12:00:00.000Z",
-   "summary": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siemens has released new versions for the…",
-   "author": "CISA",
-   "tags": [],
-   "priority": 1,
-   "firstSeen": "2026-12-16T07:04:35.874Z"
-  },
-  {
-   "id": "7iui1s",
-   "title": "Advance Care IP Nurse Call System",
-   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
-   "source": "CISA Advisories",
-   "category": "security",
-   "published": "2026-12-15T12:00:00.000Z",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP Nurse Call System (web management interface) vers:all/* (CVE-2026-146700) CVSS Vendor Equipment v3…",
-   "author": "CISA",
-   "tags": [],
-   "priority": 1,
-   "firstSeen": "2026-12-16T07:04:35.874Z"
-  },
-  {
-   "id": "2ozuso",
-   "title": "Siemens Private Mendix Platform",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
-   "source": "CISA Advisories",
-   "category": "security",
-   "published": "2026-12-15T12:00:00.000Z",
-   "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of-bounds write that…",
-   "author": "CISA",
-   "tags": [],
-   "priority": 1,
-   "firstSeen": "2026-12-16T07:04:35.874Z"
-  },
-  {
-   "id": "8gph6h",
-   "title": "Siemens SIMATIC S7-1500",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
-   "source": "CISA Advisories",
-   "category": "security",
-   "published": "2026-12-15T12:00:00.000Z",
-   "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availability of affected devices. Siemens has…",
-   "author": "CISA",
-   "tags": [],
-   "priority": 1,
-   "firstSeen": "2026-12-16T07:04:35.874Z"
-  },
-  {
-   "id": "z0l5p7",
-   "title": "Siemens SICAM FCM Configurator",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
-   "source": "CISA Advisories",
-   "category": "security",
-   "published": "2026-12-15T12:00:00.000Z",
-   "summary": "View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of…",
-   "author": "CISA",
-   "tags": [],
-   "priority": 1,
-   "firstSeen": "2026-12-16T07:04:35.874Z"
-  },
-  {
-   "id": "1s7v1tc",
-   "title": "CISA Malcolm",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01",
-   "source": "CISA Advisories",
-   "category": "security",
-   "published": "2026-12-15T12:00:00.000Z",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to access unauthorized information, obtain credentials, and cause a denial-of-service condition. The following versions of CISA Malcolm are affected: Malcolm CVSS Vendor Equipment v3 8.7 CISA Malcolm 9 Vulnerabilities Use of…",
-   "author": "CISA",
-   "tags": [],
-   "priority": 1,
-   "firstSeen": "2026-12-16T07:04:35.874Z"
-  },
-  {
-   "id": "gryt92",
-   "title": "Mitsubishi Electric GX Works3",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
-   "source": "CISA Advisories",
-   "category": "security",
-   "published": "2026-12-15T12:00:00.000Z",
-   "summary": "View CSAF Summary A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by directly opening the control program information stored in GX Works3 project files, and then view,…",
-   "author": "CISA",
-   "tags": [],
-   "priority": 1,
-   "firstSeen": "2026-12-16T07:04:35.874Z"
-  },
-  {
-   "id": "1rnr4tq",
-   "title": "Chrome Dev for Android Update",
-   "url": "http://chromereleases.googleblog.com/2026/12/chrome-dev-for-android-update_01792384643.html",
-   "source": "Chrome Releases",
-   "category": "webdev",
-   "published": "2026-12-15T11:43:32.411Z",
-   "summary": "Hi everyone! We've just released Chrome Dev 161 (161.0.8218.0) for Android. It's now available on Google Play . You can see a partial list of the changes in the Git log . For details on new features, check out the Chromium blog , and for details on web platform updates, check here . If you find a new issue, please let…",
-   "author": "Ben Mason",
-   "tags": [],
-   "priority": 2,
-   "firstSeen": "2026-12-16T07:04:35.874Z"
-  },
-  {
-   "id": "1vhorbn",
-   "title": "Principles of Loop Engineering",
-   "url": "https://jonathannen.com/principles-of-loop-engineering/",
-   "source": "Hacker News",
-   "category": "community",
-   "published": "2026-12-15T11:35:41Z",
-   "summary": "70 points · 28 comments",
-   "author": "@goatley",
-   "tags": [],
-   "score": 70,
-   "discussion": "https://news.ycombinator.com/item?id=50903585",
-   "priority": 1,
-   "firstSeen": "2026-12-15T12:53:29.287Z"
-  },
-  {
-   "id": "1s44as8",
-   "title": "AMD Moves Their In-House Open-Source OS To Running On Linux 7.3, Other Improvements",
-   "url": "https://www.phoronix.com/news/Ryzen-AI-Dev-Platform-Linux-7.3",
-   "source": "Phoronix",
-   "category": "platform",
-   "published": "2026-12-15T11:21:51.000Z",
-   "summary": "One of the pleasant surprises this year out of AMD was when launching their Ryzen AI Halo systems they ended up crafting their own in-house Linux distribution rather than just shipping Ubuntu or similar. This AMD Linux distro is called the Ryzen AI Developer Platform as a customized Debian Linux based OS with great…",
-   "author": "Michael Larabel",
-   "tags": [],
-   "priority": 2,
-   "firstSeen": "2026-12-15T12:53:29.287Z"
   }
  ],
  "repos": [
@@ -20022,8 +20068,8 @@
    "name": "morluto/rea",
    "url": "https://github.com/morluto/rea",
    "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
-   "stars": 507981,
-   "forks": 121078,
+   "stars": 508416,
+   "forks": 121122,
    "language": "TypeScript",
    "topics": [
     "agent-skills",
@@ -20033,7 +20079,7 @@
     "cli",
     "cpp"
    ],
-   "pushedAt": "2026-12-23T02:33:04Z",
+   "pushedAt": "2026-12-23T11:42:30Z",
    "createdAt": "2026-04-14T00:51:32Z",
    "archived": false,
    "license": {
@@ -20050,8 +20096,8 @@
    "name": "affaan-m/ECC",
    "url": "https://github.com/affaan-m/ECC",
    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-   "stars": 326927,
-   "forks": 47712,
+   "stars": 327164,
+   "forks": 47732,
    "language": "JavaScript",
    "topics": [
     "ai-agents",
@@ -20061,7 +20107,7 @@
     "developer-tools",
     "llm"
    ],
-   "pushedAt": "2026-12-22T11:17:20Z",
+   "pushedAt": "2026-12-23T11:27:06Z",
    "createdAt": "2026-01-18T00:51:51Z",
    "archived": false,
    "license": {
@@ -20078,8 +20124,8 @@
    "name": "deepseek-ai/deepseek-harness",
    "url": "https://github.com/deepseek-ai/deepseek-harness",
    "description": "DeepSeek Harness: Everything is a Plugin.",
-   "stars": 298875,
-   "forks": 37681,
+   "stars": 299078,
+   "forks": 37707,
    "language": "TypeScript",
    "topics": [
     "ai-agents",
@@ -20087,7 +20133,7 @@
     "dsh",
     "dsh-plugin"
    ],
-   "pushedAt": "2026-12-17T11:51:47Z",
+   "pushedAt": "2026-12-23T08:32:16Z",
    "createdAt": "2026-08-13T11:56:32Z",
    "archived": false,
    "license": {
@@ -20104,8 +20150,8 @@
    "name": "NousResearch/hermes-agent",
    "url": "https://github.com/NousResearch/hermes-agent",
    "description": "The agent that grows with you",
-   "stars": 275528,
-   "forks": 63053,
+   "stars": 275619,
+   "forks": 63079,
    "language": "Python",
    "topics": [
     "ai",
@@ -20115,7 +20161,7 @@
     "chatgpt",
     "claude"
    ],
-   "pushedAt": "2026-12-23T02:40:58Z",
+   "pushedAt": "2026-12-23T11:42:26Z",
    "createdAt": "2025-07-22T22:22:28Z",
    "archived": false,
    "license": {
@@ -20132,8 +20178,8 @@
    "name": "firecrawl/firecrawl",
    "url": "https://github.com/firecrawl/firecrawl",
    "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-   "stars": 223154,
-   "forks": 11636,
+   "stars": 223284,
+   "forks": 11641,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -20160,8 +20206,8 @@
    "name": "DietrichGebert/ponytail",
    "url": "https://github.com/DietrichGebert/ponytail",
    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-   "stars": 218389,
-   "forks": 12908,
+   "stars": 218576,
+   "forks": 12926,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -20188,8 +20234,8 @@
    "name": "n8n-io/n8n",
    "url": "https://github.com/n8n-io/n8n",
    "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-   "stars": 215004,
-   "forks": 61940,
+   "stars": 215035,
+   "forks": 61946,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -20199,7 +20245,7 @@
     "data-flow",
     "development"
    ],
-   "pushedAt": "2026-12-23T02:36:02Z",
+   "pushedAt": "2026-12-23T11:42:47Z",
    "createdAt": "2019-06-22T09:24:21Z",
    "archived": false,
    "license": {
@@ -20216,8 +20262,8 @@
    "name": "stablyai/orca",
    "url": "https://github.com/stablyai/orca",
    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-   "stars": 205256,
-   "forks": 13315,
+   "stars": 206729,
+   "forks": 13424,
    "language": "TypeScript",
    "topics": [
     "ade",
@@ -20227,7 +20273,7 @@
     "bot",
     "claude-code"
    ],
-   "pushedAt": "2026-12-23T02:39:46Z",
+   "pushedAt": "2026-12-23T11:41:25Z",
    "createdAt": "2026-03-17T03:28:57Z",
    "archived": false,
    "license": {
@@ -20244,8 +20290,8 @@
    "name": "Significant-Gravitas/AutoGPT",
    "url": "https://github.com/Significant-Gravitas/AutoGPT",
    "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-   "stars": 188681,
-   "forks": 45766,
+   "stars": 188682,
+   "forks": 45763,
    "language": "Python",
    "topics": [
     "agentic-ai",
@@ -20255,7 +20301,7 @@
     "ai-agent-builder",
     "ai-agents"
    ],
-   "pushedAt": "2026-12-23T02:40:09Z",
+   "pushedAt": "2026-12-23T11:39:33Z",
    "createdAt": "2023-03-16T09:21:07Z",
    "archived": false,
    "license": {
@@ -20272,8 +20318,8 @@
    "name": "Graphify-Labs/graphify",
    "url": "https://github.com/Graphify-Labs/graphify",
    "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge…",
-   "stars": 164051,
-   "forks": 15857,
+   "stars": 164213,
+   "forks": 15867,
    "language": "Python",
    "topics": [
     "ai-agents",
@@ -20300,8 +20346,8 @@
    "name": "langgenius/dify",
    "url": "https://github.com/langgenius/dify",
    "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-   "stars": 163560,
-   "forks": 25940,
+   "stars": 163584,
+   "forks": 25947,
    "language": "Python",
    "topics": [
     "agent",
@@ -20311,7 +20357,7 @@
     "ai",
     "automation"
    ],
-   "pushedAt": "2026-12-23T02:39:41Z",
+   "pushedAt": "2026-12-23T11:42:18Z",
    "createdAt": "2023-04-12T07:40:24Z",
    "archived": false,
    "license": {
@@ -20328,8 +20374,8 @@
    "name": "farion1231/cc-switch",
    "url": "https://github.com/farion1231/cc-switch",
    "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
-   "stars": 163277,
-   "forks": 10583,
+   "stars": 163447,
+   "forks": 10592,
    "language": "Rust",
    "topics": [
     "ai-tools",
@@ -20339,7 +20385,7 @@
     "desktop-app",
     "grok"
    ],
-   "pushedAt": "2026-12-23T01:26:12Z",
+   "pushedAt": "2026-12-23T11:29:38Z",
    "createdAt": "2025-08-04T14:16:16Z",
    "archived": false,
    "license": {
@@ -20356,8 +20402,8 @@
    "name": "open-webui/open-webui",
    "url": "https://github.com/open-webui/open-webui",
    "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-   "stars": 161778,
-   "forks": 23454,
+   "stars": 161826,
+   "forks": 23460,
    "language": "Svelte",
    "topics": [
     "ai",
@@ -20367,7 +20413,7 @@
     "llms",
     "mcp"
    ],
-   "pushedAt": "2026-12-23T02:40:02Z",
+   "pushedAt": "2026-12-23T03:55:31Z",
    "createdAt": "2023-10-06T22:08:27Z",
    "archived": false,
    "license": {
@@ -20384,8 +20430,8 @@
    "name": "kubernetes/kubernetes",
    "url": "https://github.com/kubernetes/kubernetes",
    "description": "Production-Grade Container Scheduling and Management",
-   "stars": 127894,
-   "forks": 44634,
+   "stars": 127891,
+   "forks": 44639,
    "language": "Go",
    "topics": [
     "cncf",
@@ -20410,8 +20456,8 @@
    "name": "sherlock-project/sherlock",
    "url": "https://github.com/sherlock-project/sherlock",
    "description": "Hunt down social media accounts by username across social networks",
-   "stars": 123939,
-   "forks": 13987,
+   "stars": 123988,
+   "forks": 13996,
    "language": "Python",
    "topics": [
     "cli",
@@ -20421,7 +20467,7 @@
     "hacktoberfest",
     "information-gathering"
    ],
-   "pushedAt": "2026-12-22T20:54:04Z",
+   "pushedAt": "2026-12-23T08:38:52Z",
    "createdAt": "2018-12-24T14:30:48Z",
    "archived": false,
    "license": {
@@ -20438,8 +20484,8 @@
    "name": "Stirling-Tools/Stirling-PDF",
    "url": "https://github.com/Stirling-Tools/Stirling-PDF",
    "description": "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere",
-   "stars": 99542,
-   "forks": 8904,
+   "stars": 99592,
+   "forks": 8911,
    "language": "TypeScript",
    "topics": [
     "docker",
@@ -20449,7 +20495,7 @@
     "pdf-converter",
     "pdf-editor"
    ],
-   "pushedAt": "2026-12-23T02:17:43Z",
+   "pushedAt": "2026-12-23T11:39:23Z",
    "createdAt": "2023-01-27T18:22:42Z",
    "archived": false,
    "license": {
@@ -20466,8 +20512,8 @@
    "name": "louislam/uptime-kuma",
    "url": "https://github.com/louislam/uptime-kuma",
    "description": "A fancy self-hosted monitoring tool",
-   "stars": 95852,
-   "forks": 8987,
+   "stars": 95860,
+   "forks": 8986,
    "language": "JavaScript",
    "topics": [
     "docker",
@@ -20477,7 +20523,7 @@
     "self-hosted",
     "selfhosted"
    ],
-   "pushedAt": "2026-12-23T00:04:46Z",
+   "pushedAt": "2026-12-23T10:37:59Z",
    "createdAt": "2021-07-03T01:02:42Z",
    "archived": false,
    "license": {
@@ -20494,7 +20540,7 @@
    "name": "netdata/netdata",
    "url": "https://github.com/netdata/netdata",
    "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+…",
-   "stars": 82017,
+   "stars": 82025,
    "forks": 6793,
    "language": "Go",
    "topics": [
@@ -20505,7 +20551,7 @@
     "database",
     "devops"
    ],
-   "pushedAt": "2026-12-23T00:12:05Z",
+   "pushedAt": "2026-12-23T10:24:25Z",
    "createdAt": "2013-06-17T18:39:10Z",
    "archived": false,
    "license": {
@@ -20522,8 +20568,8 @@
    "name": "dani-garcia/vaultwarden",
    "url": "https://github.com/dani-garcia/vaultwarden",
    "description": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
-   "stars": 73119,
-   "forks": 3679,
+   "stars": 73150,
+   "forks": 3682,
    "language": "Rust",
    "topics": [
     "bitwarden",
@@ -20550,7 +20596,7 @@
    "name": "nektos/act",
    "url": "https://github.com/nektos/act",
    "description": "Run your GitHub Actions locally 🚀",
-   "stars": 72991,
+   "stars": 72996,
    "forks": 2149,
    "language": "Go",
    "topics": [
@@ -20576,8 +20622,8 @@
    "name": "moby/moby",
    "url": "https://github.com/moby/moby",
    "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
-   "stars": 72479,
-   "forks": 19226,
+   "stars": 72489,
+   "forks": 19225,
    "language": "Go",
    "topics": [
     "containers",
@@ -20602,8 +20648,8 @@
    "name": "coollabsio/coolify",
    "url": "https://github.com/coollabsio/coolify",
    "description": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.",
-   "stars": 68591,
-   "forks": 6332,
+   "stars": 68602,
+   "forks": 6331,
    "language": "PHP",
    "topics": [
     "coolify",
@@ -20613,7 +20659,7 @@
     "docker-compose",
     "inertiajs"
    ],
-   "pushedAt": "2026-12-22T23:56:08Z",
+   "pushedAt": "2026-12-23T10:07:51Z",
    "createdAt": "2021-01-25T20:54:01Z",
    "archived": false,
    "license": {
@@ -20630,8 +20676,8 @@
    "name": "traefik/traefik",
    "url": "https://github.com/traefik/traefik",
    "description": "The Cloud Native Application Proxy",
-   "stars": 66127,
-   "forks": 6404,
+   "stars": 66139,
+   "forks": 6406,
    "language": "Go",
    "topics": [
     "consul",
@@ -20658,7 +20704,7 @@
    "name": "usememos/memos",
    "url": "https://github.com/usememos/memos",
    "description": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
-   "stars": 65248,
+   "stars": 65257,
    "forks": 5096,
    "language": "Go",
    "topics": [
@@ -20686,8 +20732,8 @@
    "name": "go-gitea/gitea",
    "url": "https://github.com/go-gitea/gitea",
    "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
-   "stars": 59789,
-   "forks": 7564,
+   "stars": 59797,
+   "forks": 7565,
    "language": "Go",
    "topics": [
     "bitbucket",
@@ -20697,7 +20743,7 @@
     "git",
     "git-gui"
    ],
-   "pushedAt": "2026-12-23T00:30:23Z",
+   "pushedAt": "2026-12-23T11:28:11Z",
    "createdAt": "2016-11-01T02:13:26Z",
    "archived": false,
    "license": {
@@ -20714,8 +20760,8 @@
    "name": "KeygraphHQ/shannon",
    "url": "https://github.com/KeygraphHQ/shannon",
    "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-   "stars": 55120,
-   "forks": 6487,
+   "stars": 55135,
+   "forks": 6492,
    "language": "TypeScript",
    "topics": [
     "ai-penetration-testing",
@@ -20742,8 +20788,8 @@
    "name": "etcd-io/etcd",
    "url": "https://github.com/etcd-io/etcd",
    "description": "Distributed reliable key-value store for the most critical data of a distributed system",
-   "stars": 52834,
-   "forks": 10705,
+   "stars": 52840,
+   "forks": 10707,
    "language": "Go",
    "topics": [
     "cncf",
@@ -20770,7 +20816,7 @@
    "name": "x64dbg/x64dbg",
    "url": "https://github.com/x64dbg/x64dbg",
    "description": "An open-source user mode debugger for Windows. Optimized for reverse engineering and malware analysis.",
-   "stars": 50676,
+   "stars": 50678,
    "forks": 3007,
    "language": "C++",
    "topics": [
@@ -20799,7 +20845,7 @@
    "url": "https://github.com/gogs/gogs",
    "description": "The painless way to host your own Git service",
    "stars": 48060,
-   "forks": 5079,
+   "forks": 5080,
    "language": "Go",
    "topics": [
     "agent-orchestration",
@@ -20827,7 +20873,7 @@
    "url": "https://github.com/LeCoupa/awesome-cheatsheets",
    "description": "👩‍💻👨‍💻 Awesome cheatsheets for popular programming languages, frameworks and development tools. They include everything you should know in one single file.",
    "stars": 46797,
-   "forks": 6667,
+   "forks": 6666,
    "language": "JavaScript",
    "topics": [
     "backend",
@@ -20855,7 +20901,7 @@
    "url": "https://github.com/RocketChat/Rocket.Chat",
    "description": "Open-source, secure collaboration for defense and government.",
    "stars": 46747,
-   "forks": 14344,
+   "forks": 14351,
    "language": "TypeScript",
    "topics": [
     "chat",
@@ -20865,7 +20911,7 @@
     "hacktoberfest",
     "javascript"
    ],
-   "pushedAt": "2026-12-23T02:27:57Z",
+   "pushedAt": "2026-12-23T09:14:52Z",
    "createdAt": "2015-05-19T07:36:09Z",
    "archived": false,
    "license": {
@@ -20882,7 +20928,7 @@
    "name": "getsentry/sentry",
    "url": "https://github.com/getsentry/sentry",
    "description": "Developer-first error tracking and performance monitoring",
-   "stars": 46028,
+   "stars": 46030,
    "forks": 5023,
    "language": "Python",
    "topics": [
@@ -20893,7 +20939,7 @@
     "devops",
     "django"
    ],
-   "pushedAt": "2026-12-23T01:44:46Z",
+   "pushedAt": "2026-12-23T11:34:30Z",
    "createdAt": "2010-08-30T22:06:41Z",
    "archived": false,
    "license": {
@@ -20910,8 +20956,8 @@
    "name": "Kong/kong",
    "url": "https://github.com/Kong/kong",
    "description": "🦍 The API and AI Gateway",
-   "stars": 44534,
-   "forks": 5261,
+   "stars": 44533,
+   "forks": 5259,
    "language": "Lua",
    "topics": [
     "ai",
@@ -20921,7 +20967,7 @@
     "apis",
     "artificial-intelligence"
    ],
-   "pushedAt": "2026-12-15T15:04:06Z",
+   "pushedAt": "2026-12-23T09:27:24Z",
    "createdAt": "2014-11-17T23:56:08Z",
    "archived": false,
    "license": {
@@ -20938,8 +20984,8 @@
    "name": "soxoj/maigret",
    "url": "https://github.com/soxoj/maigret",
    "description": "🕵️‍♂️ Collect a dossier on a person by username from 6K websites",
-   "stars": 42163,
-   "forks": 3486,
+   "stars": 42176,
+   "forks": 3487,
    "language": "Python",
    "topics": [
     "cli",
@@ -20949,7 +20995,7 @@
     "infosec",
     "investigation"
    ],
-   "pushedAt": "2026-12-22T18:59:19Z",
+   "pushedAt": "2026-12-23T11:16:11Z",
    "createdAt": "2020-06-27T14:16:42Z",
    "archived": false,
    "license": {
@@ -20966,8 +21012,8 @@
    "name": "ToolJet/ToolJet",
    "url": "https://github.com/ToolJet/ToolJet",
    "description": "Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and…",
-   "stars": 41405,
-   "forks": 5533,
+   "stars": 41407,
+   "forks": 5531,
    "language": "HTML",
    "topics": [
     "ai-app-builder",
@@ -20977,7 +21023,7 @@
     "internal-tool",
     "internal-tools"
    ],
-   "pushedAt": "2026-12-22T22:57:30Z",
+   "pushedAt": "2026-12-23T11:15:34Z",
    "createdAt": "2021-03-30T08:51:34Z",
    "archived": false,
    "license": {
@@ -20994,8 +21040,8 @@
    "name": "aquasecurity/trivy",
    "url": "https://github.com/aquasecurity/trivy",
    "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-   "stars": 41297,
-   "forks": 1116,
+   "stars": 41304,
+   "forks": 1118,
    "language": "Go",
    "topics": [
     "containers",
@@ -21005,7 +21051,7 @@
     "golang",
     "hacktoberfest"
    ],
-   "pushedAt": "2026-12-22T11:50:42Z",
+   "pushedAt": "2026-12-23T10:46:30Z",
    "createdAt": "2019-04-11T01:01:07Z",
    "archived": false,
    "license": {
@@ -21018,40 +21064,12 @@
    "bucketLabel": "Defensive & appsec"
   },
   {
-   "id": "gh-1229774092",
-   "name": "elementalsouls/Claude-BugHunter",
-   "url": "https://github.com/elementalsouls/Claude-BugHunter",
-   "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure…",
-   "stars": 40419,
-   "forks": 3515,
-   "language": "Python",
-   "topics": [
-    "ai-security",
-    "anthropic",
-    "application-security",
-    "bug-bounty",
-    "bugbounty",
-    "bugcrowd"
-   ],
-   "pushedAt": "2026-12-22T04:29:36Z",
-   "createdAt": "2026-05-05T11:22:32Z",
-   "archived": false,
-   "license": {
-    "spdx": "MIT",
-    "name": "MIT License",
-    "class": "permissive",
-    "note": "Permissive — reuse and redistribute freely with attribution."
-   },
-   "bucket": "security",
-   "bucketLabel": "Security & pentesting"
-  },
-  {
    "id": "gh-1497050842",
    "name": "walidboulanouar/freefall",
    "url": "https://github.com/walidboulanouar/freefall",
    "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-   "stars": 40329,
-   "forks": 6753,
+   "stars": 41023,
+   "forks": 6854,
    "language": "Python",
    "topics": [
     "ai-agent",
@@ -21061,7 +21079,7 @@
     "gemini",
     "linux"
    ],
-   "pushedAt": "2026-12-23T01:18:26Z",
+   "pushedAt": "2026-12-23T10:54:00Z",
    "createdAt": "2026-12-15T00:03:35Z",
    "archived": false,
    "license": {
@@ -21074,11 +21092,39 @@
    "bucketLabel": "Rising repos (30d)"
   },
   {
+   "id": "gh-1229774092",
+   "name": "elementalsouls/Claude-BugHunter",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure…",
+   "stars": 40490,
+   "forks": 3518,
+   "language": "Python",
+   "topics": [
+    "ai-security",
+    "anthropic",
+    "application-security",
+    "bug-bounty",
+    "bugbounty",
+    "bugcrowd"
+   ],
+   "pushedAt": "2026-12-23T04:29:52Z",
+   "createdAt": "2026-05-05T11:22:32Z",
+   "archived": false,
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "class": "permissive",
+    "note": "Permissive — reuse and redistribute freely with attribution."
+   },
+   "bucket": "security",
+   "bucketLabel": "Security & pentesting"
+  },
+  {
    "id": "gh-4793392",
    "name": "sqlmapproject/sqlmap",
    "url": "https://github.com/sqlmapproject/sqlmap",
    "description": "Automatic SQL injection and database takeover tool",
-   "stars": 39311,
+   "stars": 39310,
    "forks": 6490,
    "language": "Python",
    "topics": [
@@ -21089,7 +21135,7 @@
     "dbms",
     "detection"
    ],
-   "pushedAt": "2026-12-23T00:05:47Z",
+   "pushedAt": "2026-12-23T08:55:50Z",
    "createdAt": "2012-06-26T09:52:15Z",
    "archived": false,
    "license": {
@@ -21106,7 +21152,7 @@
    "name": "Dokploy/dokploy",
    "url": "https://github.com/Dokploy/dokploy",
    "description": "Open Source Alternative to Vercel, Netlify and Heroku.",
-   "stars": 39168,
+   "stars": 39172,
    "forks": 3279,
    "language": "TypeScript",
    "topics": [
@@ -21117,7 +21163,7 @@
     "databases",
     "deployment"
    ],
-   "pushedAt": "2026-12-22T23:47:17Z",
+   "pushedAt": "2026-12-23T05:27:40Z",
    "createdAt": "2024-04-19T07:49:30Z",
    "archived": false,
    "license": {
@@ -21134,8 +21180,8 @@
    "name": "vxcontrol/pentagi",
    "url": "https://github.com/vxcontrol/pentagi",
    "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
-   "stars": 36756,
-   "forks": 6086,
+   "stars": 36775,
+   "forks": 6093,
    "language": "Go",
    "topics": [
     "ai-agents",
@@ -21162,8 +21208,8 @@
    "name": "wrong-nebula/sculta",
    "url": "https://github.com/wrong-nebula/sculta",
    "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-   "stars": 36180,
-   "forks": 2779,
+   "stars": 36493,
+   "forks": 2798,
    "language": "Rust",
    "topics": [
     "3d",
@@ -21173,7 +21219,7 @@
     "gltf",
     "mcp"
    ],
-   "pushedAt": "2026-12-22T13:55:14Z",
+   "pushedAt": "2026-12-23T10:42:19Z",
    "createdAt": "2026-12-02T18:09:07Z",
    "archived": false,
    "license": {
@@ -21190,8 +21236,8 @@
    "name": "awesome-foss/awesome-sysadmin",
    "url": "https://github.com/awesome-foss/awesome-sysadmin",
    "description": "A curated list of amazingly awesome open-source sysadmin resources.",
-   "stars": 36005,
-   "forks": 2144,
+   "stars": 36006,
+   "forks": 2143,
    "language": "—",
    "topics": [
     "awesome",
@@ -21218,7 +21264,7 @@
    "name": "lissy93/web-check",
    "url": "https://github.com/lissy93/web-check",
    "description": "🕵️‍♂️ All-in-one OSINT tool for analysing any website",
-   "stars": 35888,
+   "stars": 35892,
    "forks": 3010,
    "language": "TypeScript",
    "topics": [
@@ -21228,7 +21274,7 @@
     "security-tools",
     "sysadmin"
    ],
-   "pushedAt": "2026-12-21T21:53:44Z",
+   "pushedAt": "2026-12-23T11:21:29Z",
    "createdAt": "2023-06-25T14:32:11Z",
    "archived": false,
    "license": {
@@ -21245,8 +21291,8 @@
    "name": "Infisical/infisical",
    "url": "https://github.com/Infisical/infisical",
    "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-   "stars": 34411,
-   "forks": 2759,
+   "stars": 34437,
+   "forks": 2760,
    "language": "TypeScript",
    "topics": [
     "acme",
@@ -21256,7 +21302,7 @@
     "devsecops",
     "environment-variables"
    ],
-   "pushedAt": "2026-12-23T02:32:25Z",
+   "pushedAt": "2026-12-23T11:26:24Z",
    "createdAt": "2022-08-05T13:50:00Z",
    "archived": false,
    "license": {
@@ -21273,8 +21319,8 @@
    "name": "floci-io/floci",
    "url": "https://github.com/floci-io/floci",
    "description": "Light, fluffy, and always free - The AWS Local Emulator alternative",
-   "stars": 32676,
-   "forks": 3678,
+   "stars": 32682,
+   "forks": 3680,
    "language": "Java",
    "topics": [
     "aws",
@@ -21284,7 +21330,7 @@
     "ec2",
     "ecs"
    ],
-   "pushedAt": "2026-12-23T02:40:47Z",
+   "pushedAt": "2026-12-23T11:34:57Z",
    "createdAt": "2026-02-18T02:28:29Z",
    "archived": false,
    "license": {
@@ -21301,8 +21347,8 @@
    "name": "gitleaks/gitleaks",
    "url": "https://github.com/gitleaks/gitleaks",
    "description": "Find secrets with Gitleaks 🔑",
-   "stars": 32033,
-   "forks": 2500,
+   "stars": 32047,
+   "forks": 2501,
    "language": "Go",
    "topics": [
     "ai-powered",
@@ -21329,8 +21375,8 @@
    "name": "anthropics/rattle",
    "url": "https://github.com/anthropics/rattle",
    "description": "",
-   "stars": 31593,
-   "forks": 2606,
+   "stars": 31968,
+   "forks": 2653,
    "language": "Rust",
    "topics": [],
    "pushedAt": "2026-12-17T18:59:46Z",
@@ -21378,8 +21424,8 @@
    "name": "jitsi/jitsi-meet",
    "url": "https://github.com/jitsi/jitsi-meet",
    "description": "Jitsi Meet - Secure, Simple and Scalable Video Conferences that you use as a standalone app or embed in your web application.",
-   "stars": 30484,
-   "forks": 8236,
+   "stars": 30493,
+   "forks": 8239,
    "language": "TypeScript",
    "topics": [
     "debian",
@@ -21389,7 +21435,7 @@
     "scalable-video-conferences",
     "sfu"
    ],
-   "pushedAt": "2026-12-23T02:30:46Z",
+   "pushedAt": "2026-12-23T05:17:41Z",
    "createdAt": "2013-12-16T12:51:09Z",
    "archived": false,
    "license": {
@@ -21406,8 +21452,8 @@
    "name": "ossrs/srs",
    "url": "https://github.com/ossrs/srs",
    "description": "SRS is a simple, high-performance, AI-driven real-time media server supporting RTMP, WebRTC, HLS, HTTP-FLV, HTTP-TS, SRT, MPEG-DASH, and GB28181, with codec support for H.264, H.265, AV1, VP9, AAC, Opus, and G.711.",
-   "stars": 29537,
-   "forks": 5705,
+   "stars": 29538,
+   "forks": 5704,
    "language": "C++",
    "topics": [
     "ai-driven",
@@ -21434,8 +21480,8 @@
    "name": "promptfoo/promptfoo",
    "url": "https://github.com/promptfoo/promptfoo",
    "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD…",
-   "stars": 28747,
-   "forks": 3107,
+   "stars": 28761,
+   "forks": 3115,
    "language": "TypeScript",
    "topics": [
     "ci",
@@ -21445,7 +21491,7 @@
     "evaluation-framework",
     "llm"
    ],
-   "pushedAt": "2026-12-23T02:10:57Z",
+   "pushedAt": "2026-12-23T11:26:01Z",
    "createdAt": "2023-04-28T15:48:49Z",
    "archived": false,
    "license": {
@@ -21458,11 +21504,60 @@
    "bucketLabel": "Security & pentesting"
   },
   {
+   "id": "gh-1503277210",
+   "name": "the-shop/mitnc",
+   "url": "https://github.com/the-shop/mitnc",
+   "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+   "stars": 22919,
+   "forks": 637,
+   "language": "—",
+   "topics": [],
+   "pushedAt": "2026-12-19T13:25:03Z",
+   "createdAt": "2026-12-19T13:24:49Z",
+   "archived": false,
+   "license": {
+    "spdx": "NOASSERTION",
+    "name": "Other",
+    "class": "none",
+    "note": "Custom or unrecognised licence — read it if you plan to redistribute."
+   },
+   "bucket": "trending",
+   "bucketLabel": "Rising repos (30d)"
+  },
+  {
+   "id": "gh-997390194",
+   "name": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "description": "Autonomous Hacking Agent for Red Team",
+   "stars": 22883,
+   "forks": 3891,
+   "language": "Python",
+   "topics": [
+    "agent",
+    "ai",
+    "ai-penetration-testing",
+    "aof",
+    "autonomous-exploit-testing",
+    "cybersecurity"
+   ],
+   "pushedAt": "2026-12-23T08:40:03Z",
+   "createdAt": "2025-06-06T12:55:02Z",
+   "archived": false,
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache License 2.0",
+    "class": "permissive",
+    "note": "Permissive — reuse and redistribute freely with attribution."
+   },
+   "bucket": "security",
+   "bucketLabel": "Security & pentesting"
+  },
+  {
    "id": "gh-247350713",
    "name": "m1k1o/neko",
    "url": "https://github.com/m1k1o/neko",
    "description": "A self hosted virtual browser that runs in docker and uses WebRTC.",
-   "stars": 22848,
+   "stars": 22849,
    "forks": 1684,
    "language": "Go",
    "topics": [
@@ -21490,7 +21585,7 @@
    "name": "livekit/livekit",
    "url": "https://github.com/livekit/livekit",
    "description": "End-to-end realtime stack for connecting humans and AI",
-   "stars": 22816,
+   "stars": 22824,
    "forks": 2700,
    "language": "Go",
    "topics": [
@@ -21501,7 +21596,7 @@
     "voice",
     "voice-ai"
    ],
-   "pushedAt": "2026-12-22T17:06:48Z",
+   "pushedAt": "2026-12-23T07:13:56Z",
    "createdAt": "2020-09-30T06:49:46Z",
    "archived": false,
    "license": {
@@ -21512,55 +21607,6 @@
    },
    "bucket": "eventtech",
    "bucketLabel": "Realtime & streaming"
-  },
-  {
-   "id": "gh-997390194",
-   "name": "BitterSecurity/Decepticon",
-   "url": "https://github.com/BitterSecurity/Decepticon",
-   "description": "Autonomous Hacking Agent for Red Team",
-   "stars": 22696,
-   "forks": 3845,
-   "language": "Python",
-   "topics": [
-    "agent",
-    "ai",
-    "ai-penetration-testing",
-    "aof",
-    "autonomous-exploit-testing",
-    "cybersecurity"
-   ],
-   "pushedAt": "2026-12-23T02:15:23Z",
-   "createdAt": "2025-06-06T12:55:02Z",
-   "archived": false,
-   "license": {
-    "spdx": "Apache-2.0",
-    "name": "Apache License 2.0",
-    "class": "permissive",
-    "note": "Permissive — reuse and redistribute freely with attribution."
-   },
-   "bucket": "security",
-   "bucketLabel": "Security & pentesting"
-  },
-  {
-   "id": "gh-1503277210",
-   "name": "the-shop/mitnc",
-   "url": "https://github.com/the-shop/mitnc",
-   "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-   "stars": 22154,
-   "forks": 614,
-   "language": "—",
-   "topics": [],
-   "pushedAt": "2026-12-19T13:25:03Z",
-   "createdAt": "2026-12-19T13:24:49Z",
-   "archived": false,
-   "license": {
-    "spdx": "NOASSERTION",
-    "name": "Other",
-    "class": "none",
-    "note": "Custom or unrecognised licence — read it if you plan to redistribute."
-   },
-   "bucket": "trending",
-   "bucketLabel": "Rising repos (30d)"
   },
   {
    "id": "gh-197261780",
@@ -21578,7 +21624,7 @@
     "ctf",
     "ctf-tools"
    ],
-   "pushedAt": "2026-12-23T02:37:18Z",
+   "pushedAt": "2026-12-23T11:40:23Z",
    "createdAt": "2019-07-16T20:20:39Z",
    "archived": false,
    "license": {
@@ -21595,8 +21641,8 @@
    "name": "bluenviron/mediamtx",
    "url": "https://github.com/bluenviron/mediamtx",
    "description": "Ready-to-use Media-over-QUIC / SRT / WebRTC / RTSP / RTMP / LL-HLS / MPEG-TS / RTP live media server and media proxy that allows to read, publish, proxy, record and playback real-time video and audio streams.",
-   "stars": 20992,
-   "forks": 2533,
+   "stars": 20995,
+   "forks": 2534,
    "language": "Go",
    "topics": [
     "go",
@@ -21606,7 +21652,7 @@
     "media-server",
     "moq"
    ],
-   "pushedAt": "2026-12-22T17:02:34Z",
+   "pushedAt": "2026-12-23T05:08:36Z",
    "createdAt": "2019-12-28T20:08:43Z",
    "archived": false,
    "license": {
@@ -21623,8 +21669,8 @@
    "name": "tiann/iDroid",
    "url": "https://github.com/tiann/iDroid",
    "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
-   "stars": 19062,
-   "forks": 2154,
+   "stars": 19510,
+   "forks": 2197,
    "language": "C++",
    "topics": [
     "android",
@@ -21634,7 +21680,7 @@
     "ipados",
     "macos"
    ],
-   "pushedAt": "2026-12-23T02:39:34Z",
+   "pushedAt": "2026-12-23T10:47:31Z",
    "createdAt": "2026-12-09T12:52:57Z",
    "archived": false,
    "license": {
@@ -21652,7 +21698,7 @@
    "url": "https://github.com/ZLMediaKit/ZLMediaKit",
    "description": "WebRTC/RTSP/RTMP/HTTP/HLS/HTTP-FLV/WebSocket-FLV/HTTP-TS/HTTP-fMP4/WebSocket-TS/WebSocket-fMP4/GB28181/SRT/STUN/TURN server and client framework based on C++11",
    "stars": 17858,
-   "forks": 4203,
+   "forks": 4204,
    "language": "C++",
    "topics": [
     "flv",
@@ -21707,11 +21753,11 @@
    "name": "rokartur/rscode",
    "url": "https://github.com/rokartur/rscode",
    "description": "Visual Studio Code, rebuilt in Rust",
-   "stars": 14996,
-   "forks": 936,
+   "stars": 15157,
+   "forks": 954,
    "language": "Rust",
    "topics": [],
-   "pushedAt": "2026-12-22T23:19:16Z",
+   "pushedAt": "2026-12-23T06:35:43Z",
    "createdAt": "2026-11-25T10:08:13Z",
    "archived": false,
    "license": {
@@ -21728,8 +21774,8 @@
    "name": "LewisOrton/tailremote",
    "url": "https://github.com/LewisOrton/tailremote",
    "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-   "stars": 13591,
-   "forks": 1179,
+   "stars": 13911,
+   "forks": 1212,
    "language": "C",
    "topics": [
     "hevc",
@@ -21756,7 +21802,7 @@
    "name": "gary23w/f-ck_data_brokers",
    "url": "https://github.com/gary23w/f-ck_data_brokers",
    "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-   "stars": 11404,
+   "stars": 11446,
    "forks": 828,
    "language": "Python",
    "topics": [
@@ -21767,7 +21813,7 @@
     "gdpr",
     "lgpd"
    ],
-   "pushedAt": "2026-12-22T23:12:02Z",
+   "pushedAt": "2026-12-23T11:29:29Z",
    "createdAt": "2026-11-26T17:53:07Z",
    "archived": false,
    "license": {
@@ -21784,8 +21830,8 @@
    "name": "jonathanmuller/NoModem",
    "url": "https://github.com/jonathanmuller/NoModem",
    "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-   "stars": 10631,
-   "forks": 1368,
+   "stars": 10827,
+   "forks": 1406,
    "language": "C",
    "topics": [],
    "pushedAt": "2026-12-22T22:00:32Z",
@@ -21805,8 +21851,8 @@
    "name": "nvdriver/nvdriver",
    "url": "https://github.com/nvdriver/nvdriver",
    "description": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
-   "stars": 10017,
-   "forks": 1271,
+   "stars": 10044,
+   "forks": 1272,
    "language": "Rust",
    "topics": [
     "cuda",
@@ -21816,7 +21862,7 @@
     "nvidia",
     "open-source-driver"
    ],
-   "pushedAt": "2026-12-23T01:48:30Z",
+   "pushedAt": "2026-12-23T11:40:46Z",
    "createdAt": "2026-11-27T20:42:34Z",
    "archived": false,
    "license": {
@@ -21833,8 +21879,8 @@
    "name": "alesha-pro/llm.asm",
    "url": "https://github.com/alesha-pro/llm.asm",
    "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
-   "stars": 9406,
-   "forks": 1402,
+   "stars": 9428,
+   "forks": 1405,
    "language": "Assembly",
    "topics": [
     "assembly",
@@ -21844,7 +21890,7 @@
     "llm",
     "machine-learning"
    ],
-   "pushedAt": "2026-12-22T23:05:50Z",
+   "pushedAt": "2026-12-23T09:50:44Z",
    "createdAt": "2026-11-25T07:28:51Z",
    "archived": false,
    "license": {
@@ -21861,8 +21907,8 @@
    "name": "HKUDS/Game-Anything",
    "url": "https://github.com/HKUDS/Game-Anything",
    "description": "Game-Anything: Play Games. Learn Anything",
-   "stars": 9055,
-   "forks": 871,
+   "stars": 9098,
+   "forks": 876,
    "language": "JavaScript",
    "topics": [
     "agentic-ai",
@@ -21872,7 +21918,7 @@
     "game-based-learning",
     "game-development"
    ],
-   "pushedAt": "2026-12-22T04:15:22Z",
+   "pushedAt": "2026-12-23T07:36:24Z",
    "createdAt": "2026-12-06T05:12:35Z",
    "archived": false,
    "license": {
@@ -21890,7 +21936,7 @@
    "url": "https://github.com/HiEventsDev/Hi.Events",
    "description": "Open-source event management and ticket selling platform — perfect for concerts, conferences, and everything in between 🎟️ If you find this project helpful, please consider giving us a star ⭐️",
    "stars": 4239,
-   "forks": 771,
+   "forks": 772,
    "language": "PHP",
    "topics": [
     "attendize-alternative",
@@ -21918,7 +21964,7 @@
    "url": "https://github.com/golevelup/nestjs",
    "description": "A collection of badass modules and utilities to help you level up your NestJS applications 🚀",
    "stars": 2756,
-   "forks": 309,
+   "forks": 307,
    "language": "TypeScript",
    "topics": [
     "event-management",
@@ -22008,7 +22054,7 @@
     "lists",
     "members"
    ],
-   "pushedAt": "2026-12-21T21:34:17Z",
+   "pushedAt": "2026-12-23T11:05:55Z",
    "createdAt": "2015-01-05T11:03:46Z",
    "archived": false,
    "license": {
@@ -22036,7 +22082,7 @@
     "hacktoberfest",
     "hitobito"
    ],
-   "pushedAt": "2026-12-22T22:11:43Z",
+   "pushedAt": "2026-12-23T10:47:54Z",
    "createdAt": "2013-07-30T12:33:41Z",
    "archived": false,
    "license": {
